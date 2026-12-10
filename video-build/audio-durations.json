@@ -2,141 +2,361 @@
   {
     "video": "was-ist-politik",
     "id": "s1",
-    "seconds": 10.356
+    "seconds": 15.912
+  },
+  {
+    "video": "was-ist-politik",
+    "id": "s10",
+    "seconds": 14.112
+  },
+  {
+    "video": "was-ist-politik",
+    "id": "s11",
+    "seconds": 15
+  },
+  {
+    "video": "was-ist-politik",
+    "id": "s12",
+    "seconds": 10.272
   },
   {
     "video": "was-ist-politik",
     "id": "s2",
-    "seconds": 11.378
+    "seconds": 17.784
   },
   {
     "video": "was-ist-politik",
     "id": "s3",
-    "seconds": 9.799
+    "seconds": 15.552
   },
   {
     "video": "was-ist-politik",
     "id": "s4",
-    "seconds": 13.096
+    "seconds": 15.528
   },
   {
     "video": "was-ist-politik",
     "id": "s5",
-    "seconds": 10.774
+    "seconds": 15.672
   },
   {
     "video": "was-ist-politik",
     "id": "s6",
-    "seconds": 10.82
+    "seconds": 13.368
   },
   {
     "video": "was-ist-politik",
     "id": "s7",
-    "seconds": 7.012
+    "seconds": 16.704
+  },
+  {
+    "video": "was-ist-politik",
+    "id": "s8",
+    "seconds": 17.448
+  },
+  {
+    "video": "was-ist-politik",
+    "id": "s9",
+    "seconds": 15.384
   },
   {
     "video": "bundestag",
     "id": "s1",
-    "seconds": 10.356
+    "seconds": 13.488
+  },
+  {
+    "video": "bundestag",
+    "id": "s10",
+    "seconds": 14.832
+  },
+  {
+    "video": "bundestag",
+    "id": "s11",
+    "seconds": 11.064
+  },
+  {
+    "video": "bundestag",
+    "id": "s12",
+    "seconds": 8.424
   },
   {
     "video": "bundestag",
     "id": "s2",
-    "seconds": 11.796
+    "seconds": 15.504
   },
   {
     "video": "bundestag",
     "id": "s3",
-    "seconds": 10.774
+    "seconds": 15.216
   },
   {
     "video": "bundestag",
     "id": "s4",
-    "seconds": 10.96
+    "seconds": 12.6
   },
   {
     "video": "bundestag",
     "id": "s5",
-    "seconds": 9.288
+    "seconds": 13.896
   },
   {
     "video": "bundestag",
     "id": "s6",
-    "seconds": 9.66
+    "seconds": 12.024
   },
   {
     "video": "bundestag",
     "id": "s7",
-    "seconds": 7.245
+    "seconds": 13.152
+  },
+  {
+    "video": "bundestag",
+    "id": "s8",
+    "seconds": 14.544
+  },
+  {
+    "video": "bundestag",
+    "id": "s9",
+    "seconds": 12.168
   },
   {
     "video": "markt-und-preis",
     "id": "s1",
-    "seconds": 10.913
+    "seconds": 14.496
+  },
+  {
+    "video": "markt-und-preis",
+    "id": "s10",
+    "seconds": 13.128
+  },
+  {
+    "video": "markt-und-preis",
+    "id": "s11",
+    "seconds": 10.704
+  },
+  {
+    "video": "markt-und-preis",
+    "id": "s12",
+    "seconds": 7.752
   },
   {
     "video": "markt-und-preis",
     "id": "s2",
-    "seconds": 12.399
+    "seconds": 14.808
   },
   {
     "video": "markt-und-preis",
     "id": "s3",
-    "seconds": 12.121
+    "seconds": 16.08
   },
   {
     "video": "markt-und-preis",
     "id": "s4",
-    "seconds": 11.703
+    "seconds": 13.728
   },
   {
     "video": "markt-und-preis",
     "id": "s5",
-    "seconds": 9.149
+    "seconds": 13.704
   },
   {
     "video": "markt-und-preis",
     "id": "s6",
-    "seconds": 10.774
+    "seconds": 12.024
   },
   {
     "video": "markt-und-preis",
     "id": "s7",
-    "seconds": 6.084
+    "seconds": 14.544
+  },
+  {
+    "video": "markt-und-preis",
+    "id": "s8",
+    "seconds": 13.032
+  },
+  {
+    "video": "markt-und-preis",
+    "id": "s9",
+    "seconds": 14.448
   },
   {
     "video": "europa",
     "id": "s1",
-    "seconds": 10.495
+    "seconds": 11.952
+  },
+  {
+    "video": "europa",
+    "id": "s10",
+    "seconds": 14.664
+  },
+  {
+    "video": "europa",
+    "id": "s11",
+    "seconds": 12.864
+  },
+  {
+    "video": "europa",
+    "id": "s12",
+    "seconds": 8.736
   },
   {
     "video": "europa",
     "id": "s2",
-    "seconds": 10.82
+    "seconds": 12.168
   },
   {
     "video": "europa",
     "id": "s3",
-    "seconds": 10.217
+    "seconds": 13.008
   },
   {
     "video": "europa",
     "id": "s4",
-    "seconds": 11.749
+    "seconds": 15.144
   },
   {
     "video": "europa",
     "id": "s5",
-    "seconds": 11.099
+    "seconds": 15.696
   },
   {
     "video": "europa",
     "id": "s6",
-    "seconds": 12.167
+    "seconds": 13.152
   },
   {
     "video": "europa",
     "id": "s7",
-    "seconds": 7.198
+    "seconds": 13.752
+  },
+  {
+    "video": "europa",
+    "id": "s8",
+    "seconds": 13.512
+  },
+  {
+    "video": "europa",
+    "id": "s9",
+    "seconds": 13.608
+  },
+  {
+    "video": "grundrechte",
+    "id": "s1",
+    "seconds": 12.288
+  },
+  {
+    "video": "grundrechte",
+    "id": "s10",
+    "seconds": 10.776
+  },
+  {
+    "video": "grundrechte",
+    "id": "s11",
+    "seconds": 11.28
+  },
+  {
+    "video": "grundrechte",
+    "id": "s12",
+    "seconds": 7.344
+  },
+  {
+    "video": "grundrechte",
+    "id": "s2",
+    "seconds": 14.736
+  },
+  {
+    "video": "grundrechte",
+    "id": "s3",
+    "seconds": 11.928
+  },
+  {
+    "video": "grundrechte",
+    "id": "s4",
+    "seconds": 14.688
+  },
+  {
+    "video": "grundrechte",
+    "id": "s5",
+    "seconds": 13.728
+  },
+  {
+    "video": "grundrechte",
+    "id": "s6",
+    "seconds": 12.768
+  },
+  {
+    "video": "grundrechte",
+    "id": "s7",
+    "seconds": 13.008
+  },
+  {
+    "video": "grundrechte",
+    "id": "s8",
+    "seconds": 13.944
+  },
+  {
+    "video": "grundrechte",
+    "id": "s9",
+    "seconds": 10.608
+  },
+  {
+    "video": "geld",
+    "id": "s1",
+    "seconds": 10.992
+  },
+  {
+    "video": "geld",
+    "id": "s10",
+    "seconds": 12.096
+  },
+  {
+    "video": "geld",
+    "id": "s11",
+    "seconds": 14.328
+  },
+  {
+    "video": "geld",
+    "id": "s12",
+    "seconds": 7.944
+  },
+  {
+    "video": "geld",
+    "id": "s2",
+    "seconds": 13.632
+  },
+  {
+    "video": "geld",
+    "id": "s3",
+    "seconds": 11.088
+  },
+  {
+    "video": "geld",
+    "id": "s4",
+    "seconds": 10.704
+  },
+  {
+    "video": "geld",
+    "id": "s5",
+    "seconds": 14.088
+  },
+  {
+    "video": "geld",
+    "id": "s6",
+    "seconds": 13.488
+  },
+  {
+    "video": "geld",
+    "id": "s7",
+    "seconds": 12.264
+  },
+  {
+    "video": "geld",
+    "id": "s8",
+    "seconds": 13.584
+  },
+  {
+    "video": "geld",
+    "id": "s9",
+    "seconds": 12.288
   }
 ]

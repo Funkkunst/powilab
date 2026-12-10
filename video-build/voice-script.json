@@ -5,25 +5,35 @@
     {
       "id": "was-ist-politik",
       "segments": [
-        { "id": "s1", "text": "Politik ist kein Zuschauersport. Sie beginnt im Alltag: bei der Frage, ob eine Straße gebaut wird, wie die Schule finanziert wird und wer entscheidet, was für alle gilt." },
-        { "id": "s2", "text": "Politik meint die verbindlichen Regeln des Zusammenlebens. Privat ist, was nur mich betrifft. Öffentlich ist, was viele betrifft. Und genau dort beginnt der Streit über die richtige Lösung." },
-        { "id": "s3", "text": "Fachleute unterscheiden drei Seiten: die Form mit Verfassung und Parlament, den Prozess des Ringens um Mehrheiten und den Inhalt, also die konkrete Sachfrage." },
+        { "id": "s1", "text": "Politik ist kein Zuschauersport. Sie beginnt im Alltag: bei der Frage, ob eine Straße gebaut wird, wie die Schule finanziert wird und wer entscheidet, was für alle gilt. Genau darum geht es in der Politik." },
+        { "id": "s2", "text": "Politik meint die verbindlichen Regeln des Zusammenlebens. Privat ist, was nur mich betrifft. Öffentlich ist, was viele betrifft. Die Grenze ist umstritten: Ist ein Tempolimit Privatsache oder eine öffentliche Frage?" },
+        { "id": "s3", "text": "Fachleute unterscheiden drei Seiten: Polity meint die Form mit Verfassung und Parlament. Politics meint den Prozess des Ringens um Mehrheiten. Policy meint den Inhalt, also die konkrete Sachfrage." },
         { "id": "s4", "text": "Interessen prallen aufeinander. Eine Familie braucht bezahlbare Mieten, ein Vermieter möchte Rendite, die Stadt will Wohnraum schaffen. Politik muss diese Interessen sichtbar machen und zu einer Entscheidung bringen." },
-        { "id": "s5", "text": "Macht heißt, Themen auf die Tagesordnung zu setzen und Entscheidungen durchzusetzen. Kompromiss heißt, unterschiedliche Interessen so zu verbinden, dass eine tragfähige Regel entsteht." },
+        { "id": "s5", "text": "Wer bestimmt, worüber gesprochen wird? Diese Macht heißt Agenda-Setting. Lobbygruppen, Parteien, Medien und Bewegungen konkurrieren darum. Dabei ist nicht jede Stimme gleich laut." },
         { "id": "s6", "text": "In einer Demokratie entscheidet die Mehrheit. Aber Grundrechte, Gerichte und freie Wahlen begrenzen ihre Macht. Das unterscheidet Demokratie von bloßer Herrschaft der Zahl." },
-        { "id": "s7", "text": "Auf PoWiLab warten zehn Themen, sechzig Fragen und sechs Streitfragen. Politik verstehen, am besten sofort." }
+        { "id": "s7", "text": "Kompromisse gelten oft als Verrat. Dabei sind sie das Ergebnis ernsthaften Abwägens: Beide Seiten geben etwas auf, damit eine gemeinsame Regel entsteht. Ein guter Kompromiss ist mehr als der kleinste gemeinsame Nenner." },
+        { "id": "s8", "text": "Ein Beispiel: Tempolimit. Befürworter verweisen auf Sicherheit und Klima. Gegner auf Freiheit und wirtschaftliche Kosten. Beide Seiten haben Argumente. Die Frage ist, welches schwerer wiegt." },
+        { "id": "s9", "text": "Konflikte eskalieren, wenn aus Sachfragen Identitätsfragen werden. Wer den anderen nur noch als Gegner sieht, kann nicht mehr abwägen. Medien und Algorithmen können diese Polarisierung verstärken." },
+        { "id": "s10", "text": "Politik ist nicht nur Wählen. Du kannst protestieren, dich in Vereinen engagieren, an Bürgerräten teilnehmen oder dich in einer Partei organisieren. Demokratie lebt von Beteiligung." },
+        { "id": "s11", "text": "Wer nichts tut, überlässt die Entscheidungen anderen. Demokratie braucht Menschen, die mitreden, nachfragen und auch Niederlagen aushalten. Das ist anstrengend, aber der Kern der Sache." },
+        { "id": "s12", "text": "Auf PoWiLab warten sechzehn Themen, sechsundneunzig Fragen und sechs Streitfragen. Politik verstehen, am besten sofort." }
       ]
     },
     {
       "id": "bundestag",
       "segments": [
         { "id": "s1", "text": "Der Bundestag ist die Volksvertretung Deutschlands. Seit der Wahlrechtsreform hat er regulär sechshundertdreißig Sitze. Hier werden Gesetze beschlossen und die Regierung kontrolliert." },
-        { "id": "s2", "text": "Die Abgeordneten sind nur ihrem Gewissen unterworfen. In der Praxis organisieren sie sich in Fraktionen. Die Opposition hat die Aufgabe, Alternativen aufzuzeigen und die Regierung zu kritisieren." },
-        { "id": "s3", "text": "Der Bundestag beschließt Gesetze, kontrolliert die Regierung, entscheidet über den Haushalt und wählt den Bundeskanzler. Ohne Parlament läuft in der deutschen Demokratie nichts." },
-        { "id": "s4", "text": "Ein Gesetz beginnt meist als Regierungsentwurf. Der Bundesrat nimmt Stellung, Ausschüsse beraten, der Bundestag debattiert und stimmt ab. Danach entscheidet der Bundesrat erneut." },
-        { "id": "s5", "text": "Der Bundesrat vertritt die sechzehn Länder mit neunundsechzig Stimmen. Bei Zustimmungsgesetzen kann er blockieren. So teilen sich Bund und Länder die Macht." },
-        { "id": "s6", "text": "Der Bundespräsident prüft und unterschreibt das Gesetz. Danach wird es im Bundesgesetzblatt verkündet. Gegen das Gesetz kann das Bundesverfassungsgericht angerufen werden." },
-        { "id": "s7", "text": "Teste dein Wissen auf PoWiLab: Bundestag, Bundesrat und der Weg eines Gesetzes, mit Quiz und Quellen." }
+        { "id": "s2", "text": "Gewählt wird in Wahlkreisen und über Landeslisten. Die Erststimme entscheidet über Direktmandate, die Zweitstimme über das Kräfteverhältnis der Parteien. Deshalb ist die Zweitstimme für die Mehrheit entscheidend." },
+        { "id": "s3", "text": "Die Abgeordneten sind nur ihrem Gewissen unterworfen. In der Praxis organisieren sie sich in Fraktionen. Die Opposition hat die Aufgabe, Alternativen aufzuzeigen und die Regierung zu kritisieren." },
+        { "id": "s4", "text": "Der Bundestag beschließt Gesetze, kontrolliert die Regierung, entscheidet über den Haushalt und wählt den Bundeskanzler. Ohne Parlament läuft in der deutschen Demokratie nichts." },
+        { "id": "s5", "text": "Ein Gesetz beginnt meist als Regierungsentwurf. Der Bundesrat nimmt Stellung, Ausschüsse beraten, der Bundestag debattiert und stimmt ab. Danach entscheidet der Bundesrat erneut." },
+        { "id": "s6", "text": "Der Bundesrat vertritt die sechzehn Länder mit neunundsechzig Stimmen. Bei Zustimmungsgesetzen kann er blockieren. So teilen sich Bund und Länder die Macht." },
+        { "id": "s7", "text": "Der Bundespräsident prüft und unterschreibt das Gesetz. Danach wird es im Bundesgesetzblatt verkündet. Gegen das Gesetz kann das Bundesverfassungsgericht angerufen werden." },
+        { "id": "s8", "text": "Ausschüsse sind die Werkstätten des Parlaments. Dort werden Experten angehört, Formulierungen geprüft und Kompromisse vorbereitet. Die entscheidende Arbeit passiert oft vor der großen Debatte." },
+        { "id": "s9", "text": "Der Haushalt ist das wichtigste Steuerungsinstrument. Der Bundestag entscheidet, wofür Geld ausgegeben wird, von Schulen über Verteidigung bis zu Sozialleistungen." },
+        { "id": "s10", "text": "Kritiker sagen: Der Bundestag ist langsam, kompliziert und zu sehr von Fraktionsdisziplin geprägt. Befürworter entgegnen: Kontrolle, Kompromiss und Minderheitenschutz brauchen Zeit." },
+        { "id": "s11", "text": "Eine starke Demokratie braucht ein starkes Parlament. Nicht weil Abgeordnete immer recht haben, sondern weil sie Entscheidungen öffentlich begründen müssen." },
+        { "id": "s12", "text": "Teste dein Wissen auf PoWiLab: Bundestag, Bundesrat und der Weg eines Gesetzes, mit Quiz und Quellen." }
       ]
     },
     {
@@ -33,9 +43,14 @@
         { "id": "s2", "text": "Steigt die Nachfrage und das Angebot bleibt gleich, steigt der Preis. Sinkt die Nachfrage, sinkt er. So bringen sich Angebot und Nachfrage in ein Gleichgewicht, jedenfalls in der Theorie." },
         { "id": "s3", "text": "Wettbewerb soll Anbieter dazu bringen, besser und günstiger zu werden. Bei einem Monopol gibt es keine Alternative. Bei einem Kartell sprechen Anbieter Preise ab. Beides schadet Verbrauchern." },
         { "id": "s4", "text": "Deshalb greift der Staat ein: Das Kartellamt verbietet Preisabsprachen und prüft Fusionen. Verbraucherschutz und Umweltauflagen sollen verhindern, dass Wettbewerb auf Kosten anderer geht." },
-        { "id": "s5", "text": "Die soziale Marktwirtschaft verbindet freien Wettbewerb mit sozialem Ausgleich. Der Staat schützt den Wettbewerb und die Schwachen, ohne die Preise zentral festzulegen." },
-        { "id": "s6", "text": "Unternehmen kombinieren Arbeit, Kapital, Boden und Wissen. Gewerkschaften und Arbeitgeberverbände verhandeln Tarifverträge. Betriebsräte vertreten die Beschäftigten im Betrieb." },
-        { "id": "s7", "text": "Auf PoWiLab kannst du Märkte, Preise und die soziale Marktwirtschaft mit sechzig Fragen trainieren." }
+        { "id": "s5", "text": "Marktversagen entsteht, wenn Preise die wahren Kosten nicht zeigen. Umweltverschmutzung ist oft kostenlos, öffentliche Güter werden zu wenig produziert, Monopole können Preise treiben." },
+        { "id": "s6", "text": "Die soziale Marktwirtschaft verbindet freien Wettbewerb mit sozialem Ausgleich. Der Staat schützt den Wettbewerb und die Schwachen, ohne die Preise zentral festzulegen." },
+        { "id": "s7", "text": "Unternehmen kombinieren Arbeit, Kapital, Boden und Wissen. Sie produzieren Güter, schaffen Arbeitsplätze und tragen Risiko. Gewinn ist auch die Grundlage für Investitionen." },
+        { "id": "s8", "text": "Gewerkschaften und Arbeitgeberverbände verhandeln Tarifverträge. Betriebsräte vertreten die Beschäftigten im Betrieb. Mitbestimmung soll Machtungleichgewichte ausgleichen." },
+        { "id": "s9", "text": "Steigen die Preise dauerhaft, sinkt die Kaufkraft. Inflation trifft Sparer und Menschen mit festen Einkommen besonders. Die Zentralbank versucht, mit dem Leitzins gegenzusteuern." },
+        { "id": "s10", "text": "Der Markt ist kein Naturgesetz. Regeln, Wettbewerb und soziale Sicherung entscheiden mit, ob er fair bleibt. Diese Regeln sind politisch und damit veränderbar." },
+        { "id": "s11", "text": "Wer Märkte verstehen will, muss Preise, Macht und Regeln zusammen denken. Kein Markt funktioniert ohne Vertrauen und Rechtssicherheit." },
+        { "id": "s12", "text": "Auf PoWiLab kannst du Märkte, Preise und die soziale Marktwirtschaft mit sechsundneunzig Fragen trainieren." }
       ]
     },
     {
@@ -43,11 +58,50 @@
       "segments": [
         { "id": "s1", "text": "Die Europäische Union ist kein ferner Verein. Sie bestimmt, wie dein Handy geladen wird, welche Daten Unternehmen speichern dürfen und wie sauber das Wasser sein muss." },
         { "id": "s2", "text": "Siebenundzwanzig Staaten haben sich zusammengeschlossen. Aus der Montanunion nach dem Zweiten Weltkrieg wurden die Europäischen Gemeinschaften und schließlich die Europäische Union." },
-        { "id": "s3", "text": "Die Kommission schlägt Gesetze vor. Das Europäische Parlament wird direkt gewählt und entscheidet mit. Der Rat der EU besteht aus den Fachministern der Mitgliedstaaten." },
-        { "id": "s4", "text": "Der Europäische Rat legt die Leitlinien fest, der Europäische Gerichtshof wacht über das Recht, die Zentralbank über den Euro. Europäische Richtlinien müssen in nationales Recht umgesetzt werden." },
-        { "id": "s5", "text": "Der Binnenmarkt beruht auf vier Freiheiten: Waren, Personen, Dienstleistungen und Kapital. Das schafft Auswahl und günstigere Preise, verlangt aber gemeinsame Standards." },
-        { "id": "s6", "text": "Die EU ist umstritten: Bürokratie und Macht der Kommission auf der einen Seite, Frieden und gemeinsame Problemlösung auf der anderen. Der Brexit zeigt, wie eng beides zusammenhängt." },
-        { "id": "s7", "text": "Auf PoWiLab erwarten dich Institutionen, Binnenmarkt und Streitfragen zur EU, kostenlos und ohne Anmeldung." }
+        { "id": "s3", "text": "Die EU beruht auf Werten: Menschenwürde, Freiheit, Demokratie, Gleichheit, Rechtsstaatlichkeit und Menschenrechte. Wer beitritt, muss diese Werte achten." },
+        { "id": "s4", "text": "Die Kommission schlägt Gesetze vor und überwacht ihre Einhaltung. Das Europäische Parlament wird direkt gewählt und entscheidet mit. Der Rat der EU besteht aus den Fachministern der Mitgliedstaaten." },
+        { "id": "s5", "text": "Der Europäische Rat legt die Leitlinien fest. Der Europäische Gerichtshof wacht über das Recht. Die Europäische Zentralbank steuert den Euro. Jede Institution hat eine eigene Aufgabe." },
+        { "id": "s6", "text": "Europäische Richtlinien müssen in nationales Recht umgesetzt werden. Verordnungen gelten unmittelbar. So entsteht ein gemeinsamer Rechtsraum mit unterschiedlichen Wegen." },
+        { "id": "s7", "text": "Der Binnenmarkt beruht auf vier Freiheiten: Waren, Personen, Dienstleistungen und Kapital. Das schafft Auswahl und günstigere Preise, verlangt aber gemeinsame Standards." },
+        { "id": "s8", "text": "Der Euro erleichtert Handel und Reisen. Zugleich nimmt er den Staaten einen Teil ihrer Geldpolitik. In Krisen wird sichtbar, wie eng die Volkswirtschaften verbunden sind." },
+        { "id": "s9", "text": "Die EU ist umstritten: Bürokratie und Macht der Kommission auf der einen Seite, Frieden und gemeinsame Problemlösung auf der anderen. Der Brexit zeigt, wie eng beides zusammenhängt." },
+        { "id": "s10", "text": "Klima, Migration, Sicherheit und Digitalisierung lassen sich national kaum lösen. Europa ist deshalb kein Selbstzweck, sondern ein Werkzeug für Probleme, die größer sind als ein Staat." },
+        { "id": "s11", "text": "Ob die EU gut funktioniert, hängt davon ab, ob Bürgerinnen und Bürger sie verstehen und kontrollieren. Demokratie braucht auch auf europäischer Ebene Öffentlichkeit." },
+        { "id": "s12", "text": "Auf PoWiLab erwarten dich Institutionen, Binnenmarkt und Streitfragen zur EU, kostenlos und ohne Anmeldung." }
+      ]
+    },
+    {
+      "id": "grundrechte",
+      "segments": [
+        { "id": "s1", "text": "Grundrechte sind der wichtigste Teil des Grundgesetzes. Sie schützen nicht nur vor dem Staat, sondern machen Demokratie erst möglich: Meinung, Versammlung, Wahlen." },
+        { "id": "s2", "text": "Artikel 1 lautet: Die Würde des Menschen ist unantastbar. Jeder Mensch hat diesen Wert, unabhängig von Herkunft, Leistung oder Gesundheit. Der Staat muss sie achten und schützen." },
+        { "id": "s3", "text": "Artikel 2 schützt Leben, körperliche Unversehrtheit und freie Entfaltung. Artikel 3 verlangt Gleichheit vor dem Gesetz und verbietet Diskriminierung." },
+        { "id": "s4", "text": "Artikel 5 schützt Meinungs-, Informations- und Pressefreiheit. Auch unbequeme Meinungen sind geschützt. Grenzen liegen bei allgemeinen Gesetzen, Jugendschutz und persönlicher Ehre." },
+        { "id": "s5", "text": "Artikel 8 schützt die Versammlungsfreiheit. Demonstrationen sind kein Störfall, sondern Teil der Demokratie. Sie können angemeldet und unter Auflagen gestellt werden." },
+        { "id": "s6", "text": "Grundrechte gelten nicht schrankenlos. Eingriffe brauchen eine gesetzliche Grundlage und müssen verhältnismäßig sein: legitim, geeignet, erforderlich und angemessen." },
+        { "id": "s7", "text": "Der Wesensgehalt eines Grundrechts bleibt geschützt. Artikel 79 Absatz 3 macht Menschenwürde und Demokratie unveränderbar, auch für eine Mehrheit im Parlament." },
+        { "id": "s8", "text": "Meinungsfreiheit und Persönlichkeitsrecht können kollidieren. Eine harte Kritik ist etwas anderes als eine Beleidigung oder Bedrohung. Gerichte müssen im Einzelfall abwägen." },
+        { "id": "s9", "text": "Das Recht auf informationelle Selbstbestimmung schützt deine Daten. Wer nicht weiß, was über ihn gespeichert wird, kann sein Verhalten nicht frei planen." },
+        { "id": "s10", "text": "Grundrechte gelten auch in der Schule. Eine Demonstration darf nicht willkürlich verboten werden, und Daten dürfen nicht ohne Grund gespeichert werden." },
+        { "id": "s11", "text": "Grundrechte müssen verteidigt werden, von Gerichten, Medien und Zivilgesellschaft. Sie sind keine Selbstverständlichkeit, sondern eine Aufgabe." },
+        { "id": "s12", "text": "Teste dein Wissen auf PoWiLab: Grundrechte, Menschenwürde und die Grenzen staatlicher Macht." }
+      ]
+    },
+    {
+      "id": "geld",
+      "segments": [
+        { "id": "s1", "text": "Geld begleitet dich jeden Tag. Es wirkt selbstverständlich, dabei beruht es auf Vertrauen, Regeln und einer Zentralbank, die es stabil hält." },
+        { "id": "s2", "text": "Geld ist Tauschmittel, Recheneinheit und Wertspeicher. Ohne Geld müsste getauscht werden: Brot gegen Schuhe, Haarschnitt gegen Kartoffeln. Das wäre unpraktisch." },
+        { "id": "s3", "text": "Der Euro ist die gemeinsame Währung in weiten Teilen der EU. Die Europäische Zentralbank steuert die Geldmenge und soll die Preise stabil halten." },
+        { "id": "s4", "text": "Inflation bedeutet, dass das allgemeine Preisniveau dauerhaft steigt. Die Kaufkraft sinkt: Für denselben Betrag bekommst du weniger." },
+        { "id": "s5", "text": "Gemessen wird Inflation mit einem Warenkorb. Er enthält Lebensmittel, Miete, Energie und Freizeit. Der Durchschnitt verdeckt, dass manche Haushalte stärker betroffen sind." },
+        { "id": "s6", "text": "Inflation kann von der Nachfrage kommen, von den Kosten oder von der Geldmenge. Auch Erwartungen spielen eine Rolle: Wer Inflation erwartet, handelt oft so, dass sie kommt." },
+        { "id": "s7", "text": "Inflation trifft nicht alle gleich. Sparer verlieren Kaufkraft, Schuldner mit festen Zinsen profitieren. Löhne und Renten hinken oft hinterher." },
+        { "id": "s8", "text": "Die Zentralbank erhöht den Leitzins, wenn die Inflation zu hoch ist. Kredite werden teurer, Konsum und Investitionen sinken, der Preisdruck lässt nach, aber nicht sofort." },
+        { "id": "s9", "text": "Ein Beispiel: Kostete ein Einkauf früher fünfzig Euro und heute sechzig, brauchst du zwanzig Prozent mehr Geld für dieselben Güter. Das ist Kaufkraftverlust." },
+        { "id": "s10", "text": "Besonders hart trifft Inflation Menschen mit kleinen Einkommen. Sie geben einen großen Teil für Energie und Lebensmittel aus, deren Preise oft stark steigen." },
+        { "id": "s11", "text": "Politik kann mit Entlastungen, Löhnen und Sozialleistungen reagieren. Die Zentralbank bleibt unabhängig. Beides zusammen bestimmt, wie gerecht die Folgen verteilt werden." },
+        { "id": "s12", "text": "Auf PoWiLab kannst du Geld, Inflation und die Rolle der Zentralbank mit sechsundneunzig Fragen trainieren." }
       ]
     }
   ]

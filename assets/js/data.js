@@ -55,6 +55,7 @@ window.POWI = {
       short: "Warum streiten Menschen über Regeln – und wie werden aus vielen Meinungen gemeinsame Entscheidungen?",
       era: "demokratie",
       years: "Grundbegriff",
+      image: "was-ist-politik",
       icon: "compass",
       level: 1,
       minutes: 25,
@@ -163,6 +164,7 @@ window.POWI = {
       short: "Welche Rechte hat jede Person – und was darf der Staat nie tun?",
       era: "demokratie",
       years: "Art. 1–19 GG",
+      image: "grundrechte",
       icon: "shield",
       level: 2,
       minutes: 30,
@@ -271,6 +273,7 @@ window.POWI = {
       short: "Warum ist die Macht in einer Demokratie geteilt – und was hält sie im Zaum?",
       era: "demokratie",
       years: "Art. 20 & 79 GG",
+      image: "demokratie-rechtsstaat",
       icon: "columns",
       level: 3,
       minutes: 30,
@@ -380,6 +383,7 @@ window.POWI = {
       short: "Wer entscheidet in Berlin – und wie wird aus einem Vorschlag ein Gesetz?",
       era: "mitbestimmung",
       years: "Bund & Länder",
+      image: "politisches-system",
       icon: "building",
       level: 2,
       minutes: 32,
@@ -494,6 +498,7 @@ window.POWI = {
       short: "Wie werden aus Stimmen Sitze – und warum gibt es Parteien?",
       era: "mitbestimmung",
       years: "Alle vier Jahre",
+      image: "wahlen",
       icon: "vote",
       level: 2,
       minutes: 30,
@@ -603,6 +608,7 @@ window.POWI = {
       short: "Wie entsteht Öffentlichkeit – und wie erkennst du verlässliche Informationen?",
       era: "mitbestimmung",
       years: "Öffentlichkeit",
+      image: "medien",
       icon: "megaphone",
       level: 2,
       minutes: 28,
@@ -713,6 +719,7 @@ window.POWI = {
       short: "Warum kostet ein Brot, was es kostet – und was hat der Staat damit zu tun?",
       era: "wirtschaft",
       years: "Preise & Märkte",
+      image: "marktwirtschaft",
       icon: "factory",
       level: 2,
       minutes: 32,
@@ -822,6 +829,7 @@ window.POWI = {
       short: "Wie viel Ausgleich braucht eine Gesellschaft – und wer zahlt dafür?",
       era: "wirtschaft",
       years: "Ausgleich",
+      image: "sozialstaat",
       icon: "scale",
       level: 3,
       minutes: 30,
@@ -932,6 +940,7 @@ window.POWI = {
       short: "Wer entscheidet in Brüssel – und was hat das mit deinem Alltag zu tun?",
       era: "welt",
       years: "Brüssel & Straßburg",
+      image: "europa",
       icon: "globe",
       level: 3,
       minutes: 32,
@@ -1043,6 +1052,7 @@ window.POWI = {
       short: "Wie hängen ein Handy, ein T-Shirt und das Klima zusammen?",
       era: "welt",
       years: "Handel & Klima",
+      image: "globalisierung",
       icon: "leaf",
       level: 3,
       minutes: 32,
@@ -1142,54 +1152,1060 @@ window.POWI = {
           e: "Treibhausgase verteilen sich über die ganze Atmosphäre. Ein Staat allein kann das Klima nicht retten; es braucht gemeinsame Regeln und faire Lastenteilung."
         }
       ]
+    },
+
+    /* =====================================================
+       11. GELD UND INFLATION
+       ===================================================== */
+    {
+      id: "geld",
+      title: "Geld und Inflation",
+      short: "Warum ist Geld etwas wert – und warum wird es manchmal schneller weniger wert?",
+      era: "wirtschaft",
+      years: "Preise & Kaufkraft",
+      image: "geld",
+      icon: "coins",
+      level: 3,
+      minutes: 30,
+      intro: "Geld begleitet dich jeden Tag: beim Brötchenkauf, beim Sparen, beim Bezahlen mit dem Handy. Es wirkt selbstverständlich – dabei beruht es auf Vertrauen, Regeln und einer Institution, die es stabil hält. Wenn die Preise steigen, verliert Geld an Wert. Warum das passiert und wen es trifft, ist eine der wichtigsten wirtschaftlichen Fragen.",
+      goals: [
+        "die drei Funktionen von Geld erklären",
+        "Kaufkraft und Inflation voneinander unterscheiden",
+        "Ursachen und Folgen von Inflation benennen",
+        "die Rolle der Europäischen Zentralbank beurteilen"
+      ],
+      sections: [
+        {
+          h: "Wozu brauchen wir Geld?",
+          p: [
+            "Ohne Geld müsste getauscht werden: Brot gegen Schuhe, ein Haarschnitt gegen Kartoffeln. Das setzt voraus, dass beide Seiten genau das wollen, was die andere anbietet. Geld löst dieses Problem. Es ist Tauschmittel, Recheneinheit und Wertspeicher – drei Funktionen, die zusammen den Alltag erst praktisch machen.",
+            "Geld funktioniert nur, weil alle ihm vertrauen. Niemand würde Euro-Scheine annehmen, wenn er befürchtet, sie morgen nichts mehr wert. Dieses Vertrauen entsteht nicht von selbst: Es braucht eine Zentralbank, die die Geldmenge steuert, und einen Staat, der Rechtsicherheit garantiert. Geld ist deshalb keine reine Privatsache, sondern eine öffentliche Infrastruktur."
+          ],
+          term: { t: "Geld", d: "Ein allgemein anerkanntes Tauschmittel, das zugleich als Recheneinheit und Wertspeicher dient – ermöglicht durch Vertrauen und staatliche Ordnung." }
+        },
+        {
+          h: "Was Geld wert ist",
+          p: [
+            "Der Wert des Geldes zeigt sich nicht auf dem Schein, sondern im Supermarkt: Wie viel kann ich für einen Euro kaufen? Diese Kaufkraft hängt vom allgemeinen Preisniveau ab. Steigen die Preise für viele Güter dauerhaft, sinkt die Kaufkraft. Genau das nennt man Inflation.",
+            "Gemessen wird Inflation mit einem Warenkorb: Statistiker erfassen, was ein durchschnittlicher Haushalt regelmäßig kauft – Lebensmittel, Miete, Energie, Freizeit. Ändern sich die Preise dieses Korbs, ergibt sich die Inflationsrate. Sie ist ein Durchschnitt: Für manche Haushalte steigen die Kosten viel stärker, etwa wenn die Miete oder Heizung einen großen Anteil ausmacht."
+          ],
+          term: { t: "Inflation", d: "Ein anhaltender Anstieg des allgemeinen Preisniveaus. Die Kaufkraft des Geldes sinkt, weil man für denselben Betrag weniger kaufen kann." }
+        },
+        {
+          h: "Wie Inflation entsteht",
+          p: [
+            "Inflation kann von der Nachfrage kommen: Wenn viele Menschen gleichzeitig kaufen und das Angebot knapp ist, steigen die Preise. Sie kann von den Kosten kommen: Teure Energie, höhere Löhne oder Lieferengpässe treiben die Produktionskosten. Und sie kann von der Geldmenge kommen, wenn sehr viel Geld sehr wenigen Gütern gegenübersteht.",
+            "Wichtig sind auch Erwartungen. Wenn Unternehmen und Beschäftigte mit weiterer Inflation rechnen, erhöhen sie vorsorglich Preise und Löhne – und bestätigen damit die Erwartung. Diese Lohn-Preis-Spirale ist schwer zu stoppen. Deshalb beobachtet die Europäische Zentralbank nicht nur die aktuellen Preise, sondern auch, ob sich Inflation in den Köpfen festsetzt."
+          ],
+          list: [
+            "Nachfrageinflation: viel Nachfrage, knappes Angebot",
+            "Kosteninflation: Energie, Rohstoffe, Löhne",
+            "Geldmengeneffekte: zu viel Geld für zu wenige Güter",
+            "Erwartungen: Inflation wird zur selbsterfüllenden Prognose"
+          ]
+        },
+        {
+          h: "Gewinner, Verlierer und die EZB",
+          p: [
+            "Inflation trifft nicht alle gleich. Wer sein Geld auf dem Sparbuch liegen hat, verliert Kaufkraft, wenn die Zinsen unter der Inflationsrate liegen. Wer Schulden zu festen Zinsen hat, profitiert dagegen: Der Betrag wird real leichter zurückgezahlt. Auch Löhne und Renten hinken oft hinterher, weil sie nicht automatisch im gleichen Tempo steigen.",
+            "Die Europäische Zentralbank soll die Preise stabil halten – definiert als Inflationsrate von mittelfristig zwei Prozent. Ihr wichtigstes Werkzeug ist der Leitzins. Höhere Zinsen machen Kredite teurer, bremsen Investitionen und Konsum und dämpfen so die Nachfrage. Das kann dauern – und trifft zuerst die, die auf Kredite angewiesen sind."
+          ],
+          term: { t: "Leitzins", d: "Der Zinssatz, zu dem sich Banken bei der Zentralbank Geld leihen können. Er beeinflusst Kredite, Sparen und damit die gesamtwirtschaftliche Nachfrage." }
+        }
+      ],
+      merksatz: "Geld ist Vertrauen mit Regeln. Inflation ist kein Naturereignis, sondern das Ergebnis von Nachfrage, Kosten, Geldmenge – und Erwartungen.",
+      source: {
+        t: "Die Europäische Zentralbank: Preisstabilität",
+        text: "Preisstabilität ist wichtig, weil sie den Wert des Geldes erhält. Bei stabilen Preisen können Menschen langfristig planen, Unternehmen investieren und Sparer darauf vertrauen, dass ihr Geld nicht unbemerkt an Wert verliert. Die Europäische Zentralbank strebt mittelfristig eine Inflationsrate von zwei Prozent an. Sie ist unabhängig von Regierungen und darf ihnen keine Kredite gewähren.",
+        cite: "sinngemäß nach der Europäischen Zentralbank, „Preisstabilität“ (für den Unterricht gekürzt)",
+        q: "Warum ist Preisstabilität mehr als ein technisches Ziel – und warum ist die Unabhängigkeit der Zentralbank wichtig?",
+        a: "Stabile Preise schaffen Planungssicherheit für Haushalte und Unternehmen und schützen die Kaufkraft, besonders von Menschen mit kleinen Einkommen. Die Unabhängigkeit soll verhindern, dass Regierungen die Geldpolitik für kurzfristige politische Ziele nutzen – etwa um Wahlen mit billigem Geld zu finanzieren."
+      },
+      quiz: [
+        {
+          q: "Welche drei Funktionen hat Geld?",
+          options: ["Tauschmittel, Recheneinheit, Wertspeicher", "Steuer, Zoll, Subvention", "Kredit, Zins, Rendite", "Lohn, Preis, Gewinn"],
+          a: 0,
+          e: "Geld erleichtert Tausch, dient als gemeinsame Recheneinheit und speichert Wert – allerdings nur, solange die Kaufkraft einigermaßen stabil bleibt."
+        },
+        {
+          q: "Was bedeutet Inflation für die Kaufkraft?",
+          options: ["Sie steigt, weil Preise fallen.", "Sie sinkt, weil man für denselben Betrag weniger kaufen kann.", "Sie bleibt immer gleich.", "Sie betrifft nur Unternehmen."],
+          a: 1,
+          e: "Inflation bedeutet steigende Preise. Der nominelle Betrag bleibt gleich, aber real kann man weniger dafür kaufen."
+        },
+        {
+          q: "Welche Ursache von Inflation ist im Text genannt?",
+          options: ["Steigende Nachfrage bei knappem Angebot", "Sinkende Staatsausgaben", "Mehr Wettbewerb", "Fallende Energiepreise"],
+          a: 0,
+          e: "Wenn die Nachfrage stärker wächst als das Angebot, können Preise steigen. Auch Kosten, Geldmenge und Erwartungen spielen eine Rolle."
+        },
+        {
+          q: "Wer profitiert bei unerwartet hoher Inflation eher?",
+          options: ["Menschen mit hohen Sparguthaben", "Schuldner mit festen Zinsen", "Rentner mit unveränderter Rente", "Menschen mit niedrigem Einkommen"],
+          a: 1,
+          e: "Schulden verlieren real an Wert, wenn die Preise steigen. Sparer und Menschen mit festen Nominaleinkommen verlieren dagegen Kaufkraft."
+        },
+        {
+          q: "Was ist der Leitzins?",
+          options: ["Der Zinssatz für Staatsanleihen", "Der Zinssatz, zu dem Banken bei der Zentralbank Geld leihen", "Die Inflationsrate", "Der Wechselkurs des Euro"],
+          a: 1,
+          e: "Über den Leitzins beeinflusst die Zentralbank die Kreditkosten und damit Konsum und Investitionen."
+        },
+        {
+          q: "Warum ist die Unabhängigkeit der Europäischen Zentralbank wichtig?",
+          options: ["Damit sie ohne Kontrolle Geld drucken kann.", "Damit Regierungen die Geldpolitik nicht für kurzfristige politische Ziele missbrauchen.", "Damit sie Steuern erheben darf.", "Damit sie die Löhne festlegt."],
+          a: 1,
+          e: "Unabhängigkeit schützt vor politischem Druck, Geld für kurzfristige Effekte zu schaffen. Zugleich bleibt die Zentralbank rechenschaftspflichtig."
+        }
+      ]
+    },
+
+    /* =====================================================
+       12. ARBEITSMARKT UND BERUFSWAHL
+       ===================================================== */
+    {
+      id: "arbeitsmarkt",
+      title: "Arbeitsmarkt und Berufswahl",
+      short: "Wie finden Menschen Arbeit – und warum ist der Weg in den Beruf so unterschiedlich?",
+      era: "wirtschaft",
+      years: "Arbeit & Ausbildung",
+      image: "arbeitsmarkt",
+      icon: "briefcase",
+      level: 2,
+      minutes: 30,
+      intro: "Der Arbeitsmarkt ist kein anonymer Ort. Er besteht aus Menschen, die Arbeit suchen, Betrieben, die Arbeitskräfte brauchen, und Institutionen, die vermitteln, ausbilden und Regeln setzen. Für dich ist er bald konkret: Praktikum, Ausbildung, Studium, erster Job. Wer versteht, wie er funktioniert, kann bessere Entscheidungen treffen.",
+      goals: [
+        "Angebot und Nachfrage auf dem Arbeitsmarkt erklären",
+        "Formen und Ursachen von Arbeitslosigkeit unterscheiden",
+        "Wege in Ausbildung und Studium vergleichen",
+        "die Rolle von Tarifpartnern und Mitbestimmung beschreiben"
+      ],
+      sections: [
+        {
+          h: "Arbeit wird gehandelt",
+          p: [
+            "Auf dem Arbeitsmarkt treffen Angebot und Nachfrage aufeinander: Menschen bieten ihre Arbeitskraft an, Unternehmen fragen sie nach. Der Preis dafür ist der Lohn. Anders als bei einem Produkt hängen Lohn und Beschäftigung aber stark von Qualifikation, Erfahrung, Region und Branche ab.",
+            "Der Arbeitsmarkt ist kein perfekter Markt. Informationen sind unvollständig, Wege zur Arbeit kosten Zeit, und nicht jede Qualifikation passt zu jedem Betrieb. Deshalb gibt es Arbeitsagenturen, Jobcenter, Berufsberatung und Bildungseinrichtungen. Sie sollen Angebot und Nachfrage zusammenbringen und Chancen verbessern."
+          ],
+          term: { t: "Arbeitsmarkt", d: "Das Zusammentreffen von Angebot an und Nachfrage nach Arbeitskraft. Der Lohn ist der Preis, über den verhandelt wird." }
+        },
+        {
+          h: "Warum Menschen arbeitslos sind",
+          p: [
+            "Arbeitslosigkeit hat viele Ursachen. Konjunkturelle Arbeitslosigkeit entsteht, wenn die Wirtschaft schrumpft und Betriebe weniger Personal brauchen. Strukturelle Arbeitslosigkeit entsteht, wenn ganze Branchen wegfallen oder Qualifikationen nicht mehr nachgefragt werden. Friktionelle Arbeitslosigkeit ist die kurze Phase zwischen zwei Jobs.",
+            "Dazu kommen saisonale Schwankungen, etwa im Bau oder Tourismus. Arbeitslosigkeit ist nicht nur ein Einkommensproblem: Sie kann Gesundheit, Selbstwert und Teilhabe belasten. Deshalb setzen Politik und Betriebe auf Weiterbildung, Umschulung, Kurzarbeit und aktive Vermittlung – nicht nur auf Geldleistungen."
+          ],
+          list: [
+            "konjunkturell – die Wirtschaft schwächelt",
+            "strukturell – Qualifikationen oder Branchen passen nicht mehr",
+            "friktionell – Übergang zwischen zwei Jobs",
+            "saisonal – Auftragslage schwankt im Jahr"
+          ]
+        },
+        {
+          h: "Der Weg in den Beruf",
+          p: [
+            "In Deutschland führt die duale Ausbildung einen großen Teil der Jugendlichen in den Beruf: Betrieb und Berufsschule arbeiten zusammen, am Ende steht ein anerkannter Abschluss. Daneben gibt es schulische Ausbildungen, ein Studium an Universität oder Hochschule und viele Zwischenwege wie Praktika, Freiwilligendienste oder berufsvorbereitende Maßnahmen.",
+            "Die Wahl hängt nicht nur von Interessen ab, sondern auch von Schulabschluss, Wohnort, Familie und Information. Wer früh Praktika macht und mit Menschen spricht, die den Beruf ausüben, trifft oft realistischere Entscheidungen. Fachkräftemangel und Abiturquote verändern zugleich, welche Wege besonders gefragt sind."
+          ],
+          term: { t: "Duale Ausbildung", d: "Eine Berufsausbildung, die betriebliche Praxis und Berufsschule verbindet und mit einem anerkannten Abschluss endet." }
+        },
+        {
+          h: "Löhne und Mitbestimmung",
+          p: [
+            "Über Löhne und Arbeitsbedingungen verhandeln Gewerkschaften und Arbeitgeberverbände in Tarifverträgen. Diese Tarifautonomie ist im Grundgesetz geschützt. Wo kein Tarifvertrag gilt, sorgt der gesetzliche Mindestlohn für eine Untergrenze. Er ist politisch umstritten, weil er Schutz und Kosten zugleich bedeutet.",
+            "Im Betrieb vertreten Betriebsräte die Beschäftigten; in größeren Unternehmen gibt es zusätzlich Mitbestimmung im Aufsichtsrat. Diese Strukturen sollen Machtungleichgewichte ausgleichen und verhindern, dass wichtige Entscheidungen ohne die Betroffenen getroffen werden. Sie sind kein Luxus, sondern Teil der sozialen Marktwirtschaft."
+          ],
+          term: { t: "Tarifvertrag", d: "Eine Vereinbarung zwischen Gewerkschaft und Arbeitgeberverband über Löhne, Arbeitszeiten und andere Arbeitsbedingungen." }
+        }
+      ],
+      merksatz: "Der Arbeitsmarkt ist ein Markt mit Besonderheiten: Qualifikation, Region und Verhandlungsmacht entscheiden mit – und Bildung ist der wichtigste Zugang.",
+      source: {
+        t: "Artikel 9: Tarifautonomie",
+        text: "Das Recht, zur Wahrung und Förderung der Arbeits- und Wirtschaftsbedingungen Vereinigungen zu bilden, ist für jedermann und für alle Berufe gewährleistet. Abreden, die dieses Recht einschränken oder zu behindern suchen, sind nichtig; hierauf gerichtete Maßnahmen sind rechtswidrig.",
+        cite: "Grundgesetz, Art. 9 Abs. 3",
+        q: "Warum schützt das Grundgesetz Gewerkschaften und Arbeitgeberverbände besonders?",
+        a: "Weil Löhne und Arbeitsbedingungen sonst leicht einseitig festgelegt werden könnten. Die Tarifautonomie gibt beiden Seiten eine rechtlich geschützte Möglichkeit, ihre Interessen zu organisieren und auszuhandeln. Der Staat soll die Bedingungen nicht selbst diktieren."
+      },
+      quiz: [
+        {
+          q: "Was ist der Preis auf dem Arbeitsmarkt?",
+          options: ["Die Miete", "Der Lohn", "Die Steuer", "Der Zins"],
+          a: 1,
+          e: "Arbeit wird gegen Lohn angeboten und nachgefragt. Der Lohn ist der Preis, über den verhandelt wird – beeinflusst durch Qualifikation, Branche und Region."
+        },
+        {
+          q: "Welche Form von Arbeitslosigkeit entsteht, wenn eine ganze Branche wegfällt?",
+          options: ["Konjunkturelle Arbeitslosigkeit", "Strukturelle Arbeitslosigkeit", "Saisonale Arbeitslosigkeit", "Friktionelle Arbeitslosigkeit"],
+          a: 1,
+          e: "Strukturelle Arbeitslosigkeit entsteht, wenn Qualifikationen oder Branchen nicht mehr zur Nachfrage passen. Sie braucht oft Weiterbildung und Umbau."
+        },
+        {
+          q: "Was kennzeichnet die duale Ausbildung?",
+          options: ["Nur Unterricht in der Schule", "Betriebliche Praxis und Berufsschule", "Ein Studium ohne Praxis", "Eine reine Online-Ausbildung"],
+          a: 1,
+          e: "Die duale Ausbildung verbindet Betrieb und Berufsschule. Sie endet mit einem anerkannten Ausbildungsabschluss."
+        },
+        {
+          q: "Wer verhandelt in der Regel Tarifverträge?",
+          options: ["Die Bundesregierung und der Bundestag", "Gewerkschaften und Arbeitgeberverbände", "Nur die Betriebsräte", "Die Europäische Zentralbank"],
+          a: 1,
+          e: "Tarifverträge werden von Gewerkschaften und Arbeitgeberverbänden ausgehandelt. Der Staat setzt den rechtlichen Rahmen, nicht die Löhne."
+        },
+        {
+          q: "Was ist die Aufgabe eines Betriebsrats?",
+          options: ["Er vertritt die Beschäftigten im Betrieb.", "Er leitet das Unternehmen.", "Er legt die Zinssätze fest.", "Er entscheidet über die Bundestagswahl."],
+          a: 0,
+          e: "Der Betriebsrat wird von den Beschäftigten gewählt und vertritt ihre Interessen gegenüber dem Arbeitgeber."
+        },
+        {
+          q: "Warum ist der Mindestlohn umstritten?",
+          options: ["Er schützt Beschäftigte, kann aber Betriebe belasten.", "Er gilt nur für Beamte.", "Er wird von der EU verboten.", "Er ersetzt alle Tarifverträge."],
+          a: 0,
+          e: "Der Mindestlohn soll existenzsichernde Löhne garantieren. Kritiker befürchten höhere Kosten und Jobverluste, besonders in kleinen Betrieben."
+        }
+      ]
+    },
+
+    /* =====================================================
+       13. UNTERNEHMEN UND WERTSCHÖPFUNG
+       ===================================================== */
+    {
+      id: "unternehmen",
+      title: "Unternehmen und Wertschöpfung",
+      short: "Wie wird aus einer Idee ein Produkt – und wer verdient daran?",
+      era: "wirtschaft",
+      years: "Betrieb & Wertschöpfung",
+      image: "unternehmen",
+      icon: "store",
+      level: 2,
+      minutes: 28,
+      intro: "Unternehmen produzieren nicht einfach Dinge. Sie organisieren Arbeit, Kapital, Wissen und Rohstoffe so, dass aus Inputs ein Produkt oder eine Dienstleistung wird, für die Menschen zahlen. Dabei entsteht Wert – aber nicht nur für die Eigentümer. Wer versteht, wie Wertschöpfung funktioniert, versteht auch, warum Standorte, Löhne und Lieferketten politisch umstritten sind.",
+      goals: [
+        "die Grundfunktionen eines Unternehmens erklären",
+        "Wertschöpfung an einem Beispiel nachvollziehen",
+        "Rechtsformen und Größen von Unternehmen unterscheiden",
+        "gesellschaftliche Verantwortung und Grenzen unternehmerischen Handelns beurteilen"
+      ],
+      sections: [
+        {
+          h: "Was ein Unternehmen leistet",
+          p: [
+            "Ein Unternehmen kombiniert Produktionsfaktoren: Arbeit, Kapital, Boden, Wissen. Es entwickelt Produkte, organisiert Produktion und Vertrieb, wirbt um Kunden und trägt Risiko. Wenn die Einnahmen die Kosten übersteigen, entsteht Gewinn; bleibt weniger übrig, entsteht Verlust. Gewinn ist nicht automatisch ungerecht – er ist auch die Grundlage für Investitionen.",
+            "Unternehmen handeln nicht im luftleeren Raum. Sie brauchen Rechtssicherheit, Infrastruktur, qualifizierte Arbeitskräfte und Kundschaft. Umgekehrt prägen sie Regionen: Sie schaffen Arbeitsplätze, zahlen Steuern und beeinflussen, welche Qualifikationen gefragt sind. Schließt ein großer Betrieb, kann eine ganze Stadt betroffen sein."
+          ],
+          term: { t: "Unternehmen", d: "Eine wirtschaftliche Einheit, die Güter oder Dienstleistungen produziert und dafür Produktionsfaktoren kombiniert, um am Markt Einnahmen zu erzielen." }
+        },
+        {
+          h: "Wie Wertschöpfung entsteht",
+          p: [
+            "Wertschöpfung ist der Unterschied zwischen dem Wert der verkauften Leistung und dem Wert der eingekauften Vorleistungen. Eine Bäckerei kauft Mehl, Energie und Maschinen ein und verkauft Brot. Der zusätzliche Wert entsteht durch Arbeit, Wissen, Rezeptur, Service und Vertrieb – nicht durch das Mehl allein.",
+            "Wertschöpfung lässt sich über Lieferketten verfolgen. Ein Handy enthält Rohstoffe aus verschiedenen Ländern, Chips aus Fabriken, Montage in Asien und Software aus Europa. Jede Station fügt Wert hinzu – und hinterlässt ökologische und soziale Spuren. Deshalb ist die Frage, wo und wie produziert wird, auch eine politische Frage."
+          ],
+          list: [
+            "Input: Rohstoffe, Vorprodukte, Arbeit, Energie",
+            "Transformation: Produktion, Wissen, Organisation",
+            "Output: Produkt oder Dienstleistung",
+            "Wertschöpfung: Output minus Vorleistungen"
+          ]
+        },
+        {
+          h: "Rechtsformen und Größen",
+          p: [
+            "Unternehmen können sehr unterschiedlich organisiert sein. Ein Einzelunternehmen gehört einer Person, die persönlich haftet. Eine GmbH ist eine Kapitalgesellschaft mit beschränkter Haftung; eine Aktiengesellschaft (AG) kann Aktien ausgeben und Kapital von vielen Eigentümern einsammeln. Rechtsform und Größe bestimmen Haftung, Finanzierung und Mitbestimmung.",
+            "Die große Mehrheit der deutschen Unternehmen sind kleine und mittlere Betriebe – Handwerk, Handel, Dienstleistungen. Sie schaffen viele Arbeitsplätze, sind aber oft stärker von Kosten, Bürokratie und Fachkräftemangel betroffen als große Konzerne. Start-ups setzen dagegen auf schnelles Wachstum und neue Geschäftsmodelle – mit hohem Risiko."
+          ],
+          term: { t: "GmbH", d: "Gesellschaft mit beschränkter Haftung: eine Kapitalgesellschaft, bei der die Gesellschafter grundsätzlich nur mit ihrer Einlage haften." }
+        },
+        {
+          h: "Verantwortung und Grenzen",
+          p: [
+            "Unternehmen tragen Verantwortung für ihre Beschäftigten, ihre Kunden und ihre Umwelt. Das Grundgesetz formuliert das für Eigentum so: „Eigentum verpflichtet. Sein Gebrauch soll zugleich dem Wohle der Allgemeinheit dienen.“ Damit ist klar, dass wirtschaftliche Freiheit nicht schrankenlos ist.",
+            "Verantwortung kann freiwillig übernommen werden – etwa durch faire Lieferketten, Umweltstandards oder Sponsoring. Sie kann aber auch gesetzlich verlangt werden, etwa durch Arbeitsrecht, Umweltauflagen oder Lieferkettengesetze. Die Debatte dreht sich darum, wie viel der Staat vorschreiben muss und wie viel Unternehmen selbst leisten können."
+          ],
+          quote: {
+            t: "Eigentum verpflichtet. Sein Gebrauch soll zugleich dem Wohle der Allgemeinheit dienen.",
+            s: "Grundgesetz, Art. 14 Abs. 2"
+          }
+        }
+      ],
+      merksatz: "Unternehmen schaffen Wert, indem sie Inputs klüger kombinieren. Wie viel davon wem gehört und welche Folgen das hat, ist eine politische Frage.",
+      source: {
+        t: "Artikel 14: Eigentum und Verantwortung",
+        text: "Das Eigentum und das Erbrecht werden gewährleistet. Inhalt und Schranken werden durch die Gesetze bestimmt. Eigentum verpflichtet. Sein Gebrauch soll zugleich dem Wohle der Allgemeinheit dienen. Eine Enteignung ist nur zum Wohle der Allgemeinheit zulässig und nur durch Gesetz oder aufgrund eines Gesetzes, das Art und Ausmaß der Entschädigung regelt.",
+        cite: "Grundgesetz, Art. 14 Abs. 1 bis 3 (gekürzt)",
+        q: "Was bedeutet „Eigentum verpflichtet“ für Unternehmen?",
+        a: "Eigentum ist geschützt, aber nicht grenzenlos. Wer Eigentum nutzt, muss auch die Folgen für die Allgemeinheit berücksichtigen. Für Unternehmen heißt das: Sie dürfen Gewinne machen, sind aber an Gesetze, Umwelt- und Sozialstandards gebunden."
+      },
+      quiz: [
+        {
+          q: "Was ist Wertschöpfung?",
+          options: ["Der Umsatz eines Unternehmens", "Der Unterschied zwischen verkaufter Leistung und eingekauften Vorleistungen", "Der Gewinn nach Steuern", "Die Summe aller Löhne"],
+          a: 1,
+          e: "Wertschöpfung entsteht, wenn aus Vorleistungen durch Arbeit, Wissen und Organisation ein höherer Wert geschaffen wird."
+        },
+        {
+          q: "Welche Produktionsfaktoren kombiniert ein Unternehmen?",
+          options: ["Arbeit, Kapital, Boden und Wissen", "Steuern, Zölle, Subventionen", "Wahlen, Parteien, Medien", "Miete, Rente, Kindergeld"],
+          a: 0,
+          e: "Arbeit, Kapital, Boden und Wissen sind die zentralen Produktionsfaktoren. Ihre Kombination ermöglicht Produktion und Dienstleistungen."
+        },
+        {
+          q: "Wofür steht die Abkürzung GmbH?",
+          options: ["Gemeinnützige Handelsbank", "Gesellschaft mit beschränkter Haftung", "Gewerkschaft mit Betriebsrat", "Grundgesetz für Marktwirtschaft"],
+          a: 1,
+          e: "Bei einer GmbH haften die Gesellschafter grundsätzlich nur mit ihrer Einlage, nicht mit ihrem gesamten Privatvermögen."
+        },
+        {
+          q: "Was kennzeichnet kleine und mittlere Unternehmen (KMU)?",
+          options: ["Sie stellen die Mehrheit der Unternehmen und viele Arbeitsplätze.", "Sie sind alle börsennotiert.", "Sie haben keine Beschäftigten.", "Sie zahlen keine Steuern."],
+          a: 0,
+          e: "KMU prägen die deutsche Wirtschaft. Sie sind oft flexibel, aber stärker von Kosten und Fachkräftemangel betroffen."
+        },
+        {
+          q: "Was besagt Art. 14 Abs. 2 GG?",
+          options: ["Eigentum ist schrankenlos.", "Eigentum verpflichtet und soll dem Wohl der Allgemeinheit dienen.", "Der Staat darf alles enteignen.", "Nur Unternehmen dürfen Eigentum haben."],
+          a: 1,
+          e: "Eigentum ist geschützt, aber mit Verantwortung verbunden. Gesetze können Inhalt und Grenzen bestimmen."
+        },
+        {
+          q: "Warum sind Lieferketten politisch relevant?",
+          options: ["Weil sie nur innerhalb Deutschlands verlaufen.", "Weil Produktion und Handel soziale und ökologische Folgen in anderen Ländern haben.", "Weil sie keine Kosten verursachen.", "Weil sie die Inflationsrate direkt festlegen."],
+          a: 1,
+          e: "Lieferketten verbinden Länder und Betriebe. Arbeitsbedingungen, Umweltstandards und Abhängigkeiten werden dadurch zu politischen Fragen."
+        }
+      ]
+    },
+
+    /* =====================================================
+       14. INTERNATIONALE SICHERHEIT
+       ===================================================== */
+    {
+      id: "sicherheit",
+      title: "Internationale Sicherheit und Frieden",
+      short: "Warum gibt es Kriege, obwohl fast alle Staaten Frieden wollen?",
+      era: "welt",
+      years: "UN & NATO",
+      image: "sicherheit",
+      icon: "shield",
+      level: 3,
+      minutes: 30,
+      intro: "Zwischen Staaten gibt es keine Weltregierung, die Konflikte verbindlich entscheidet. Jeder Staat ist souverän – und kann seine Interessen notfalls mit Gewalt durchsetzen. Internationale Politik versucht, dieses Problem zu zähmen: mit Verträgen, Bündnissen, Sanktionen und Friedensmissionen. Ob das gelingt, ist eine der schwierigsten Fragen der Weltpolitik.",
+      goals: [
+        "das Grundproblem internationaler Politik erklären",
+        "Aufbau und Grenzen der Vereinten Nationen beschreiben",
+        "die Rolle der NATO und europäischer Sicherheitspolitik einordnen",
+        "Instrumente der Friedenssicherung und ihre Dilemmata abwägen"
+      ],
+      sections: [
+        {
+          h: "Politik ohne Weltregierung",
+          p: [
+            "Staaten sind nach dem Prinzip der Souveränität unabhängig. Es gibt keine Instanz, die sie zwingen kann, ein Urteil zu akzeptieren. Das internationale System ähnelt deshalb eher einem Markt ohne zentrale Aufsicht als einem Staat mit Regierung. Kooperation entsteht, weil sie nützt – nicht, weil sie erzwungen werden kann.",
+            "Gleichzeitig sind Staaten wirtschaftlich und ökologisch voneinander abhängig. Klimawandel, Pandemien, Terrorismus und Handelsketten machen nationale Alleingänge wirkungslos. Internationale Politik muss daher beides leisten: die Souveränität der Staaten respektieren und gemeinsame Probleme lösen. Dieses Spannungsverhältnis prägt jede Weltklimakonferenz."
+          ],
+          term: { t: "Souveränität", d: "Die Unabhängigkeit eines Staates nach innen und außen. Er unterliegt keiner höheren Gewalt, außer den Regeln, denen er selbst zugestimmt hat." }
+        },
+        {
+          h: "Die Vereinten Nationen",
+          p: [
+            "Die UN wurden 1945 gegründet, um Frieden zu sichern und Menschenrechte zu schützen. In der Generalversammlung hat jedes Land eine Stimme. Der Sicherheitsrat mit fünf ständigen Mitgliedern – USA, Russland, China, Frankreich, Großbritannien – kann verbindliche Beschlüsse fassen und Sanktionen oder militärische Maßnahmen beschließen.",
+            "Der Sicherheitsrat hat jedoch ein Vetorecht: Jedes ständige Mitglied kann einen Beschluss blockieren. Das verhindert, dass die UN gegen den Willen einer Großmacht handeln – und macht sie in vielen Konflikten handlungsunfähig. Friedensmissionen, humanitäre Hilfe und Vermittlung bleiben trotzdem wichtige Instrumente, auch wenn sie keine Kriege beenden können."
+          ],
+          term: { t: "Sicherheitsrat", d: "Das zentrale Organ der UN für Frieden und Sicherheit. Fünf ständige Mitglieder mit Vetorecht und zehn wechselnde Mitglieder." }
+        },
+        {
+          h: "NATO und europäische Verteidigung",
+          p: [
+            "Die NATO ist ein militärisches Bündnis. Artikel 5 ihres Vertrags besagt, dass ein Angriff auf ein Mitglied als Angriff auf alle gilt. Das ist eine kollektive Verteidigungsgarantie – und zugleich eine Abschreckung: Ein Angreifer müsste mit der Reaktion aller rechnen. Abschreckung funktioniert nur, wenn sie glaubwürdig ist.",
+            "Nach dem Ende des Kalten Kriegs schien Verteidigung weniger wichtig. Der Angriff Russlands auf die Ukraine 2022 hat das verändert. Europäische Staaten erhöhen ihre Verteidigungsausgaben, diskutieren Wehrdienst und koordinieren Waffenlieferungen. Zugleich bleibt die Frage, wie viel Militär Sicherheit schafft und wann Diplomatie die bessere Antwort ist."
+          ],
+          term: { t: "Bündnis", d: "Ein Vertrag zwischen Staaten, sich gegenseitig zu unterstützen – im Fall der NATO auch militärisch." }
+        },
+        {
+          h: "Frieden ist mehr als Waffenstillstand",
+          p: [
+            "Frieden bedeutet nicht nur die Abwesenheit von Krieg. Er umfasst auch Gerechtigkeit, Menschenrechte und die Möglichkeit, Konflikte ohne Gewalt zu lösen. Manche Konflikte werden durch Verhandlungen beendet, andere durch wirtschaftlichen Druck oder internationale Gerichte. Oft braucht es mehrere Instrumente gleichzeitig.",
+            "Gleichzeitig sind Sanktionen und Friedensmissionen umstritten. Sanktionen können Regierungen treffen, aber auch die Bevölkerung. Friedensmissionen können Menschen schützen, aber in Konflikte hineingezogen werden. Es gibt keine risikofreie Außenpolitik – nur Abwägungen zwischen Werten, Interessen und Folgen."
+          ],
+          list: [
+            "Diplomatie und Vermittlung",
+            "Wirtschaftssanktionen und Embargos",
+            "Friedensmissionen und humanitäre Hilfe",
+            "Internationale Gerichte und Strafverfolgung",
+            "Militärische Abschreckung und Verteidigung"
+          ]
+        }
+      ],
+      merksatz: "Internationale Politik hat kein zentrales Machtzentrum. Frieden entsteht deshalb nicht automatisch – er muss ausgehandelt, abgesichert und verteidigt werden.",
+      source: {
+        t: "Die UN-Charta: Ziele und Grundsätze",
+        text: "Die Vereinten Nationen setzen sich zum Ziel, den Weltfrieden und die internationale Sicherheit zu wahren und zu diesem Zweck wirksame kollektive Maßnahmen zur Verhütung und Beseitigung von Friedensbedrohungen zu ergreifen. Sie beruhen auf dem Grundsatz der souveränen Gleichheit aller Mitglieder. Alle Mitglieder unterlassen jede Drohung mit oder Anwendung von Gewalt, die sich gegen die territoriale Unversehrtheit oder politische Unabhängigkeit eines Staates richtet.",
+        cite: "Charta der Vereinten Nationen, Art. 1 und 2 (übersetzt und gekürzt)",
+        q: "Warum stehen Souveränität und Friedenssicherung in einem Spannungsverhältnis?",
+        a: "Die UN sollen Frieden sichern, dürfen aber die Souveränität ihrer Mitglieder nicht einfach verletzen. Deshalb sind ihre Mittel begrenzt: Sie können vermitteln, Sanktionen beschließen oder missionen entsenden, aber nicht gegen den Willen mächtiger Staaten handeln. Das Vetorecht macht dieses Dilemma sichtbar."
+      },
+      quiz: [
+        {
+          q: "Warum gibt es keine Weltregierung?",
+          options: ["Weil Staaten souverän sind und keine höhere Gewalt akzeptieren.", "Weil die UN keine Gebäude hat.", "Weil es keine internationalen Probleme gibt.", "Weil alle Staaten dieselben Gesetze haben."],
+          a: 0,
+          e: "Staaten sind unabhängig. Internationale Zusammenarbeit beruht auf freiwilliger Zustimmung, nicht auf einer übergeordneten Zwangsgewalt."
+        },
+        {
+          q: "Welche fünf Staaten sind ständige Mitglieder des UN-Sicherheitsrats?",
+          options: ["Deutschland, Frankreich, Italien, Spanien, Polen", "USA, Russland, China, Frankreich, Großbritannien", "USA, China, Indien, Brasilien, Japan", "Alle EU-Staaten"],
+          a: 1,
+          e: "Die fünf ständigen Mitglieder sind USA, Russland, China, Frankreich und Großbritannien. Sie haben ein Vetorecht."
+        },
+        {
+          q: "Was besagt Artikel 5 des NATO-Vertrags?",
+          options: ["Jedes Mitglied muss eine eigene Armee haben.", "Ein Angriff auf ein Mitglied gilt als Angriff auf alle.", "Die NATO darf überall intervenieren.", "Alle Mitglieder müssen dieselbe Sprache sprechen."],
+          a: 1,
+          e: "Art. 5 ist die kollektive Beistandsklausel. Sie ist der Kern der Abschreckung – und wurde nach dem 11. September 2001 erstmals ausgerufen."
+        },
+        {
+          q: "Was ist ein Problem von Wirtschaftssanktionen?",
+          options: ["Sie treffen oft auch die Bevölkerung und können Menschen verarmen lassen.", "Sie wirken immer sofort und vollständig.", "Sie sind völkerrechtlich verboten.", "Sie betreffen nur Regierungen, nie Unternehmen."],
+          a: 0,
+          e: "Sanktionen sollen politischen Druck erzeugen, können aber humanitäre Folgen haben. Deshalb werden Ausnahmen und gezielte Maßnahmen diskutiert."
+        },
+        {
+          q: "Was bedeutet kollektive Verteidigung?",
+          options: ["Jeder Staat verteidigt nur sein eigenes Gebiet.", "Mehrere Staaten verpflichten sich, sich gemeinsam zu verteidigen.", "Die UN entsendet immer Truppen.", "Nur die EU darf Militär einsetzen."],
+          a: 1,
+          e: "Kollektive Verteidigung beruht auf einem Bündnisvertrag: Ein Angriff auf einen wird als Angriff auf alle behandelt."
+        },
+        {
+          q: "Warum ist Frieden mehr als die Abwesenheit von Krieg?",
+          options: ["Weil Frieden auch Gerechtigkeit, Rechte und Konfliktlösung ohne Gewalt umfasst.", "Weil Frieden nur durch Militär entsteht.", "Weil es keine Kriege mehr gibt.", "Weil Frieden nur eine Frage von Verträgen ist."],
+          a: 0,
+          e: "Ein negativer Friedensbegriff meint nur die Abwesenheit von Gewalt. Positiver Frieden umfasst Gerechtigkeit, Teilhabe und die Fähigkeit, Konflikte friedlich zu lösen."
+        }
+      ]
+    },
+
+    /* =====================================================
+       15. DIGITALISIERUNG UND DATENSCHUTZ
+       ===================================================== */
+    {
+      id: "digitalisierung",
+      title: "Digitalisierung und Datenschutz",
+      short: "Wie verändert das Internet Politik – und was wissen Plattformen über dich?",
+      era: "mitbestimmung",
+      years: "Daten & Netzpolitik",
+      image: "digitalisierung",
+      icon: "cpu",
+      level: 3,
+      minutes: 30,
+      intro: "Du lädst Fotos hoch, suchst nach Begriffen, likest Beiträge – und hinterlässt dabei Daten. Unternehmen und Staaten können daraus Muster erkennen: Was interessiert dich, wann bist du online, mit wem bist du verbunden? Digitalisierung ist deshalb nicht nur eine technische Entwicklung, sondern eine politische: Sie verändert Öffentlichkeit, Macht und Freiheit.",
+      goals: [
+        "die Rolle von Plattformen und Algorithmen erklären",
+        "personenbezogene Daten und informationelle Selbstbestimmung unterscheiden",
+        "Grundzüge der DSGVO und ihre Grenzen beschreiben",
+        "Macht und Verantwortung digitaler Akteure beurteilen"
+      ],
+      sections: [
+        {
+          h: "Leben auf Plattformen",
+          p: [
+            "Soziale Netzwerke, Suchmaschinen und Videoplattformen sind zu zentralen Orten der Öffentlichkeit geworden. Sie ermöglichen Teilhabe, schnelle Information und neue Berufe – aber sie entscheiden auch mit, was gesehen wird. Ihre Algorithmen sortieren Inhalte nach Aufmerksamkeit und persönlichen Signalen, nicht nach Wahrheit oder Gemeinwohl.",
+            "Plattformen sind Unternehmen mit Gewinninteresse. Werbung ist ihr wichtigstes Geschäftsmodell: Je länger Menschen bleiben und je genauer sie sich ansprechen lassen, desto mehr Erlös. Das kann dazu führen, dass emotionale, polarisierende oder extremistische Inhalte mehr Reichweite bekommen. Öffentlichkeit wird damit nicht neutral moderiert, sondern wirtschaftlich sortiert."
+          ],
+          term: { t: "Plattform", d: "Ein digitaler Dienst, auf dem Nutzer Inhalte erstellen, teilen und konsumieren – oft finanziert durch Werbung und Daten." }
+        },
+        {
+          h: "Daten sind nicht neutral",
+          p: [
+            "Personenbezogene Daten sind alle Informationen, die sich auf eine identifizierbare Person beziehen: Name, Adresse, Standort, aber auch Verhalten, Vorlieben oder Gesundheitsdaten. Viele Daten wirken harmlos, ergeben zusammen aber ein detailliertes Profil. Dieses Profil kann für Werbung, Preisgestaltung, Kreditvergabe oder politische Beeinflussung genutzt werden.",
+            "Das Bundesverfassungsgericht hat das Recht auf informationelle Selbstbestimmung entwickelt: Jeder Mensch soll grundsätzlich selbst entscheiden können, wem er welche Daten gibt. Das ist eine Konsequenz aus der Menschenwürde und der Handlungsfreiheit. Wer nicht weiß, was über ihn gespeichert wird, kann sein Verhalten nicht frei planen."
+          ],
+          term: { t: "Informationelle Selbstbestimmung", d: "Das Recht, grundsätzlich selbst darüber zu entscheiden, welche personenbezogenen Daten erhoben, gespeichert und verwendet werden." }
+        },
+        {
+          h: "Was die DSGVO schützt",
+          p: [
+            "Die Datenschutz-Grundverordnung der EU regelt den Umgang mit personenbezogenen Daten. Sie verlangt eine Rechtsgrundlage für die Verarbeitung, begrenzt die Nutzung auf einen festgelegten Zweck und verlangt Transparenz. Betroffene haben Rechte auf Auskunft, Berichtigung, Löschung und Widerspruch.",
+            "In der Praxis stehen große Plattformen vor allem wegen der Einwilligung in der Kritik: Wer wirklich versteht, welchen Datenverarbeitungen er zustimmt? Dark Patterns, also bewusst verwirrende Gestaltung, können Einwilligungen erzeugen, die nicht freiwillig sind. Datenschutz ist deshalb nicht nur ein Formular, sondern eine Frage der Machtverteilung."
+          ],
+          list: [
+            "Rechtsgrundlage und Zweckbindung",
+            "Datenminimierung und Transparenz",
+            "Rechte auf Auskunft, Löschung und Widerspruch",
+            "Kontrolle durch unabhängige Datenschutzaufsicht"
+          ]
+        },
+        {
+          h: "Macht und Verantwortung",
+          p: [
+            "Digitale Konzerne können Meinungsbildung, Handel und Kommunikation prägen. Wenn wenige Plattformen den Zugang zur Öffentlichkeit kontrollieren, entsteht eine neue Form privater Macht. Der Staat muss deshalb nicht nur Bürger vor dem Staat schützen, sondern auch vor mächtigen Unternehmen – und zugleich selbst Grenzen respektieren.",
+            "Künstliche Intelligenz verschärft die Fragen: Wer haftet, wenn ein Algorithmus diskriminiert? Wie transparent muss eine Entscheidung sein? Der EU AI Act versucht, Risiken zu klassifizieren und hohe Anforderungen an besonders sensible Anwendungen zu stellen. Ob das reicht, wird sich zeigen – die technische Entwicklung ist oft schneller als das Recht."
+          ],
+          quote: {
+            t: "Wer nicht weiß, was über ihn gespeichert wird, kann sein Verhalten nicht frei planen.",
+            s: "frei formuliert nach dem Bundesverfassungsgericht, Volkszählungsurteil 1983"
+          }
+        }
+      ],
+      merksatz: "Digitalisierung ist keine neutrale Technik. Wer Daten kontrolliert, kontrolliert Information, Aufmerksamkeit und Macht – Datenschutz ist deshalb Demokratieschutz.",
+      source: {
+        t: "Die DSGVO: Grundsätze der Datenverarbeitung",
+        text: "Personenbezogene Daten müssen auf rechtmäßige Weise, nach Treu und Glauben und in einer für die betroffene Person nachvollziehbaren Weise verarbeitet werden. Sie dürfen nur für festgelegte, eindeutige und legitime Zwecke erhoben werden und müssen dem Zweck angemessen und erheblich sowie auf das notwendige Maß beschränkt sein. Sie müssen richtig und, wo nötig, aktuell sein.",
+        cite: "Datenschutz-Grundverordnung, Art. 5 Abs. 1 (gekürzt)",
+        q: "Warum ist Zweckbindung ein zentraler Grundsatz des Datenschutzes?",
+        a: "Zweckbindung verhindert, dass Daten, die für einen bestimmten Zweck erhoben wurden, später beliebig für andere Zwecke genutzt werden. Wer seine Daten für eine Lieferung angibt, soll nicht damit rechnen müssen, dass sie für Werbung oder politische Profilbildung verwendet werden."
+      },
+      quiz: [
+        {
+          q: "Warum sortieren Plattform-Algorithmen Inhalte nicht neutral?",
+          options: ["Weil sie nach Aufmerksamkeit und Werbeinteressen optimieren.", "Weil sie nur staatliche Nachrichten zeigen.", "Weil sie keine Daten verarbeiten.", "Weil sie alle Beiträge gleich behandeln."],
+          a: 0,
+          e: "Algorithmen optimieren meist auf Aufmerksamkeit und Verweildauer. Das kann emotionale oder polarisierende Inhalte bevorzugen."
+        },
+        {
+          q: "Was sind personenbezogene Daten?",
+          options: ["Nur Name und Adresse", "Alle Informationen über eine identifizierbare Person", "Nur Gesundheitsdaten", "Nur Daten von Unternehmen"],
+          a: 1,
+          e: "Auch Standort, Verhalten oder Vorlieben können personenbezogen sein, wenn sie sich einer Person zuordnen lassen."
+        },
+        {
+          q: "Was schützt die informationelle Selbstbestimmung?",
+          options: ["Das Recht, selbst über die Verwendung eigener Daten zu entscheiden.", "Das Recht, kostenlos im Internet zu surfen.", "Das Recht auf ein eigenes Handy.", "Das Recht, Daten anderer zu verkaufen."],
+          a: 0,
+          e: "Das Konzept stammt aus der Rechtsprechung des Bundesverfassungsgerichts und schützt die Freiheit, über die eigenen Daten zu bestimmen."
+        },
+        {
+          q: "Welches Recht gehört nicht zu den Betroffenenrechten der DSGVO?",
+          options: ["Auskunft über gespeicherte Daten", "Löschung unzulässig gespeicherter Daten", "Widerspruch gegen bestimmte Verarbeitungen", "Anspruch auf kostenlose Werbung"],
+          a: 3,
+          e: "Die DSGVO gibt Rechte auf Auskunft, Berichtigung, Löschung und Widerspruch – aber keinen Anspruch auf Werbung."
+        },
+        {
+          q: "Was ist ein Problem von Einwilligungen im Netz?",
+          options: ["Sie sind oft unverständlich oder durch verwirrende Gestaltung erzwungen.", "Sie sind immer freiwillig und transparent.", "Sie werden vom Staat vorgelesen.", "Sie gelten nur für Unternehmen."],
+          a: 0,
+          e: "Dark Patterns und komplexe Datenschutzerklärungen können dazu führen, dass Menschen zustimmen, ohne die Folgen zu überblicken."
+        },
+        {
+          q: "Warum ist Datenschutz auch Demokratieschutz?",
+          options: ["Weil Datenmissbrauch Meinungsbildung und Wahlen beeinflussen kann.", "Weil Datenschutz Wahlen ersetzt.", "Weil nur der Staat Daten speichert.", "Weil Daten automatisch wahr sind."],
+          a: 0,
+          e: "Wer Daten über Meinungen und Verhalten hat, kann Menschen gezielt beeinflussen. Datenschutz schützt deshalb auch die freie politische Willensbildung."
+        }
+      ]
+    },
+
+    /* =====================================================
+       16. VERBRAUCHER UND KONSUM
+       ===================================================== */
+    {
+      id: "verbraucher",
+      title: "Verbraucher und Konsum",
+      short: "Was kannst du beim Kauf erwarten – und wie beeinflusst Werbung deine Entscheidungen?",
+      era: "wirtschaft",
+      years: "Rechte & Konsum",
+      image: "verbraucher",
+      icon: "cart",
+      level: 2,
+      minutes: 28,
+      intro: "Jeden Tag konsumieren wir: Essen, Kleidung, Streaming, Handyvertrag. Dabei treffen wir Entscheidungen, die nicht nur unseren Geldbeutel betreffen, sondern auch Umwelt, Arbeitsbedingungen und Märkte. Verbraucherpolitik soll sicherstellen, dass diese Entscheidungen fair, sicher und transparent möglich sind.",
+      goals: [
+        "Konsumentscheidungen und ihre Folgen analysieren",
+        "wichtige Verbraucherrechte beim Kauf benennen",
+        "nachhaltigen Konsum und Greenwashing unterscheiden",
+        "Instrumente der Verbraucherpolitik beurteilen"
+      ],
+      sections: [
+        {
+          h: "Konsum ist politisch",
+          p: [
+            "Konsum bedeutet, Bedürfnisse mit Gütern oder Dienstleistungen zu befriedigen. Nicht jedes Bedürfnis ist gleich wichtig: Essen und Wohnen gehören zur Existenz, ein neues Smartphone ist eher Luxus oder Statussymbol. Werbung versucht, Bedürfnisse zu wecken und Produkte mit Gefühlen zu verbinden. Das macht Konsum zu einem Feld, in dem Unternehmen und Verbraucher um Aufmerksamkeit ringen.",
+            "Jede Kaufentscheidung hat Folgen über den eigenen Geldbeutel hinaus. Wer billige Kleidung kauft, unterstützt eine Lieferkette, die oft unter schlechten Arbeitsbedingungen produziert. Wer regionale Produkte wählt, kann lokale Betriebe stärken. Konsum ist deshalb nicht allmächtig, aber auch nicht folgenlos – er ist eine Form politischer Beteiligung mit Grenzen."
+          ],
+          term: { t: "Konsum", d: "Der Verbrauch von Gütern und Dienstleistungen zur Befriedigung von Bedürfnissen – von Lebensmitteln bis zu digitalen Abos." }
+        },
+        {
+          h: "Deine Rechte beim Kauf",
+          p: [
+            "In Deutschland und der EU hast du beim Kauf Rechte. Bei einem Mangel gilt die Gewährleistung: Der Verkäufer muss reparieren, austauschen oder den Preis mindern. Bei Online-Käufen gibt es in der Regel ein Widerrufsrecht von 14 Tagen. Preise müssen klar angegeben sein, und bei Lebensmitteln sind Inhaltsstoffe und Herkunft gekennzeichnet.",
+            "Diese Rechte gelten nicht automatisch überall gleich. Bei privaten Käufen, Auktionen oder außerhalb der EU kann es Ausnahmen geben. Wichtig ist, Belege aufzubewahren und Fristen zu beachten. Verbraucherzentralen und Schlichtungsstellen helfen, wenn Unternehmen sich nicht an Regeln halten."
+          ],
+          list: [
+            "Gewährleistung bei Mängeln",
+            "14 Tage Widerrufsrecht bei vielen Online-Käufen",
+            "klare Preis- und Produktangaben",
+            "Lebensmittelkennzeichnung und Herkunftsnachweise"
+          ]
+        },
+        {
+          h: "Nachhaltig konsumieren",
+          p: [
+            "Nachhaltiger Konsum bedeutet, wirtschaftliche, soziale und ökologische Folgen mitzudenken. Siegel und Labels können Orientierung geben, sind aber nicht alle gleich streng. Manche sind staatlich, andere privat, manche kaum überprüfbar. Wer nur auf ein Logo schaut, kann Opfer von Greenwashing werden: Unternehmen werben mit Umweltfreundlichkeit, ohne dass das Produkt insgesamt nachhaltiger ist.",
+            "Nachhaltigkeit ist zudem eine Frage des Preises. Ökologische Produkte sind oft teurer, weil externe Kosten eingerechnet werden. Für Haushalte mit kleinem Budget ist der Spielraum begrenzt. Deshalb reicht es nicht, nur an individuelle Kaufentscheidungen zu appellieren – auch Politik und Unternehmen müssen die Bedingungen verändern."
+          ],
+          term: { t: "Greenwashing", d: "Wenn Unternehmen Produkte oder ihr Image umweltfreundlicher darstellen, als sie tatsächlich sind." }
+        },
+        {
+          h: "Verbraucherpolitik",
+          p: [
+            "Verbraucherpolitik setzt Regeln für Märkte: Kennzeichnungspflichten, Sicherheitsstandards, Wettbewerbsaufsicht und klare Vertragsbedingungen. In der EU gibt es gemeinsame Mindeststandards, etwa bei Fluggastrechten, Lebensmitteln oder Datenschutz. Nationale Behörden überwachen die Einhaltung.",
+            "Gute Verbraucherpolitik schützt nicht nur Einzelne, sondern stärkt das Vertrauen in Märkte. Wenn Produkte sicher und Angaben verlässlich sind, können Menschen leichter entscheiden. Zugleich muss sie flexibel bleiben: Zu viel Bürokratie kann kleine Betriebe belasten, zu wenig Regulierung öffnet Missbrauch Tür und Tor."
+          ],
+          quote: {
+            t: "Verbraucherschutz ist kein Gegensatz zum Markt – er ist die Bedingung dafür, dass Märkte funktionieren.",
+            s: "frei formuliert nach dem Verbraucherleitbild der EU"
+          }
+        }
+      ],
+      merksatz: "Konsum ist Alltag und Politik zugleich. Wer Rechte kennt, kann sich wehren – und wer Folgen mitdenkt, kann Märkte mitgestalten.",
+      source: {
+        t: "Die EU-Grundrechtecharta: Verbraucherschutz",
+        text: "Die Politik der Union gewährleistet ein hohes Verbraucherschutzniveau. Die Union trägt den Erfordernissen des Verbraucherschutzes bei der Festlegung und Durchführung anderer Politikbereiche Rechnung. Jeder Mensch hat das Recht auf Schutz der Gesundheit, der Sicherheit und der wirtschaftlichen Interessen als Verbraucher.",
+        cite: "Charta der Grundrechte der Europäischen Union, Art. 38",
+        q: "Warum ist Verbraucherschutz in der EU-Grundrechtecharta verankert?",
+        a: "Weil Verbraucher gegenüber Unternehmen oft die schwächere Seite sind. Der Schutz von Gesundheit, Sicherheit und wirtschaftlichen Interessen ist deshalb ein grundlegendes Recht – und die EU verpflichtet sich, bei allen Politiken auf ein hohes Schutzniveau zu achten."
+      },
+      quiz: [
+        {
+          q: "Was bedeutet Gewährleistung?",
+          options: ["Der Verkäufer muss bei Mängeln reparieren, austauschen oder den Preis mindern.", "Der Käufer kann alles zurückgeben, auch ohne Grund.", "Der Staat zahlt jeden Schaden.", "Der Hersteller haftet nie."],
+          a: 0,
+          e: "Die Gewährleistung greift bei Mängeln, die beim Kauf bereits vorhanden waren. Sie unterscheidet sich vom freiwilligen Garantieversprechen."
+        },
+        {
+          q: "Wie lange gilt in der Regel das Widerrufsrecht bei Online-Käufen?",
+          options: ["7 Tage", "14 Tage", "30 Tage", "Kein Widerrufsrecht"],
+          a: 1,
+          e: "Bei vielen Online-Käufen gilt ein 14-tägiges Widerrufsrecht. Ausnahmen gibt es etwa bei individuell angefertigten Produkten."
+        },
+        {
+          q: "Was ist Greenwashing?",
+          options: ["Ein Umwelt-Siegel der EU", "Die umweltfreundlichere Darstellung eines Produkts ohne echte Grundlage", "Ein Recyclingverfahren", "Eine Steuer auf Emissionen"],
+          a: 1,
+          e: "Greenwashing ist Werbung mit Umweltfreundlichkeit, die nicht durch das gesamte Produkt oder Unternehmen gedeckt ist."
+        },
+        {
+          q: "Warum ist nachhaltiger Konsum eine politische Frage?",
+          options: ["Weil er auch von Preisen, Infrastruktur und Regeln abhängt.", "Weil nur der Staat konsumiert.", "Weil Verbraucher keine Wahl haben.", "Weil Nachhaltigkeit nichts mit Wirtschaft zu tun hat."],
+          a: 0,
+          e: "Individuelle Kaufentscheidungen sind wichtig, aber Preise, Angebot und Regeln bestimmen mit, wie leicht nachhaltiger Konsum ist."
+        },
+        {
+          q: "Welche Aufgabe haben Verbraucherzentralen?",
+          options: ["Sie beraten und unterstützen Verbraucher bei Problemen.", "Sie legen die Preise fest.", "Sie vertreten nur Unternehmen.", "Sie verbieten alle Werbungen."],
+          a: 0,
+          e: "Verbraucherzentralen informieren, beraten und vertreten Verbraucherinteressen – unabhängig von Unternehmen."
+        },
+        {
+          q: "Warum kann zu viel Verbraucherbürokratie problematisch sein?",
+          options: ["Sie kann kleine Betriebe belasten und Preise erhöhen.", "Sie schützt nie Verbraucher.", "Sie ist immer illegal.", "Sie betrifft nur Online-Shops."],
+          a: 0,
+          e: "Regeln sollen schützen, aber auch handhabbar bleiben. Zu viel Bürokratie kann kleine Anbieter überfordern und Kosten erhöhen."
+        }
+      ]
     }
 
   ],
 
+  media: [
+    {
+      "id": "was-ist-politik",
+      "src": "assets/img/was-ist-politik.webp",
+      "topic": "was-ist-politik",
+      "era": "demokratie",
+      "title": "Plenarsaal des Bundestages",
+      "caption": "Der Plenarsaal des Bundestages im Reichstagsgebäude: Hier werden Gesetze beschlossen.",
+      "alt": "Blick in den Plenarsaal des Deutschen Bundestages mit blauen Sitzen.",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "artist": "escpeapalumni",
+      "page": "https://commons.wikimedia.org/wiki/File:Plenarsaal_des_Reichstagsgeb%C3%A4udes_rechts.jpg"
+    },
+    {
+      "id": "grundrechte",
+      "src": "assets/img/grundrechte.webp",
+      "topic": "grundrechte",
+      "era": "demokratie",
+      "title": "Demonstration in Berlin",
+      "caption": "Demonstrationen sind Ausdruck der Versammlungs- und Meinungsfreiheit.",
+      "alt": "Menschen demonstrieren mit Transparenten auf einer Straße in Berlin.",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "C.Suthorn",
+      "page": "https://commons.wikimedia.org/wiki/File:Gemeinsam_gegen_Polizeigesetze,_PKK-Verbot_und_Nationalismus_01.jpg"
+    },
+    {
+      "id": "demokratie-rechtsstaat",
+      "src": "assets/img/demokratie-rechtsstaat.webp",
+      "topic": "demokratie-rechtsstaat",
+      "era": "demokratie",
+      "title": "Bundesverfassungsgericht",
+      "caption": "Das Bundesverfassungsgericht in Karlsruhe wacht über die Einhaltung der Verfassung.",
+      "alt": "Das Gebäude des Bundesverfassungsgerichts in Karlsruhe.",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Eisensafran",
+      "page": "https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg"
+    },
+    {
+      "id": "politisches-system",
+      "src": "assets/img/politisches-system.webp",
+      "topic": "politisches-system",
+      "era": "mitbestimmung",
+      "title": "Reichstagsgebäude",
+      "caption": "Der Reichstag in Berlin ist Sitz des Deutschen Bundestages.",
+      "alt": "Das Reichstagsgebäude in Berlin mit Glaskuppel.",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Daniel Schwen",
+      "page": "https://commons.wikimedia.org/wiki/File:Reichstag_pano.jpg"
+    },
+    {
+      "id": "wahlen",
+      "src": "assets/img/wahlen.webp",
+      "topic": "wahlen",
+      "era": "mitbestimmung",
+      "title": "Wahlurne",
+      "caption": "Eine Wahlurne im zentralen Wahlbüro: Wahlen machen aus Stimmen Sitze.",
+      "alt": "Eine blaue Wahlurne mit der Aufschrift Urne.",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "W.-D. Haberland",
+      "page": "https://commons.wikimedia.org/wiki/File:Wahltonne_f%C3%BCr_die_Bundestagswahl_2017,_Zentrales_Wahlb%C3%BCro_im_Technischen_Rathaus_zu_Bochum_(01).jpg"
+    },
+    {
+      "id": "medien",
+      "src": "assets/img/medien.webp",
+      "topic": "medien",
+      "era": "mitbestimmung",
+      "title": "Bundespressekonferenz",
+      "caption": "In der Bundespressekonferenz berichten Journalistinnen und Journalisten über Politik.",
+      "alt": "Journalistinnen und Journalisten bei einer Bundespressekonferenz.",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Vincent Eisfeld",
+      "page": "https://commons.wikimedia.org/wiki/File:Bundespressekonferenz_Peter_Altmaier_2_by_Vincent_Eisfeld.jpg"
+    },
+    {
+      "id": "marktwirtschaft",
+      "src": "assets/img/marktwirtschaft.webp",
+      "topic": "marktwirtschaft",
+      "era": "wirtschaft",
+      "title": "Wochenmarkt",
+      "caption": "Auf einem Wochenmarkt treffen Angebot und Nachfrage direkt aufeinander.",
+      "alt": "Marktstände mit Obst und Gemüse auf einem Wochenmarkt.",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "artist": "Sebastian Wallroth",
+      "page": "https://commons.wikimedia.org/wiki/File:Wochenmarkt_Antonplatz_2020-10-10_003.jpg"
+    },
+    {
+      "id": "sozialstaat",
+      "src": "assets/img/sozialstaat.webp",
+      "topic": "sozialstaat",
+      "era": "wirtschaft",
+      "title": "Fuggerei in Augsburg",
+      "caption": "Die Fuggerei in Augsburg gilt als älteste Sozialsiedlung der Welt.",
+      "alt": "Wohngebäude der Fuggerei in Augsburg mit gelber Fassade.",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "Adam Jones",
+      "page": "https://commons.wikimedia.org/wiki/File:Apartments_at_Fuggerei_Social-Housing_Project_-_Augsburg_-_Germany.jpg"
+    },
+    {
+      "id": "europa",
+      "src": "assets/img/europa.webp",
+      "topic": "europa",
+      "era": "welt",
+      "title": "Europäisches Parlament",
+      "caption": "Der Plenarsaal des Europäischen Parlaments in Straßburg.",
+      "alt": "Der runde Plenarsaal des Europäischen Parlaments in Straßburg.",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "Diliff",
+      "page": "https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg"
+    },
+    {
+      "id": "globalisierung",
+      "src": "assets/img/globalisierung.webp",
+      "topic": "globalisierung",
+      "era": "welt",
+      "title": "Containerschiff",
+      "caption": "Containerschiffe verbinden Produktion und Märkte auf der ganzen Welt.",
+      "alt": "Ein großes Containerschiff im Hafen.",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Petar Milošević",
+      "page": "https://commons.wikimedia.org/wiki/File:MAERSK_HANOI_Container_Ship_(Port_Koper_SIKOP,_2023).jpg"
+    },
+    {
+      "id": "geld",
+      "src": "assets/img/geld.webp",
+      "topic": "geld",
+      "era": "wirtschaft",
+      "title": "Euro-Banknoten und Münzen",
+      "caption": "Der Euro ist die gemeinsame Währung in weiten Teilen der EU.",
+      "alt": "Euro-Banknoten und Münzen auf einer Oberfläche.",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "artist": "Avij",
+      "page": "https://commons.wikimedia.org/wiki/File:Euro_coins_and_banknotes_(cropped).jpg"
+    },
+    {
+      "id": "arbeitsmarkt",
+      "src": "assets/img/arbeitsmarkt.webp",
+      "topic": "arbeitsmarkt",
+      "era": "wirtschaft",
+      "title": "Produktion bei Mercedes-Benz",
+      "caption": "Industriearbeit im Werk Wörth: Produktivität, Löhne und Arbeitsplätze hängen zusammen.",
+      "alt": "Montagelinie für Unimog-Fahrzeuge im Mercedes-Benz-Werk Wörth.",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "artist": "Klaus Nahr",
+      "page": "https://commons.wikimedia.org/wiki/File:Unimog_U400_production_(assembly_line)_Mercedes-Benz_W%C3%B6rth.jpg"
+    },
+    {
+      "id": "unternehmen",
+      "src": "assets/img/unternehmen.webp",
+      "topic": "unternehmen",
+      "era": "wirtschaft",
+      "title": "Bäckerei in Ahrweiler",
+      "caption": "Kleine und mittlere Betriebe prägen die deutsche Wirtschaft.",
+      "alt": "Schild einer Bäckerei in Ahrweiler.",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Dietmar Rabich",
+      "page": "https://commons.wikimedia.org/wiki/File:Ahrweiler,_Raths_B%C3%A4ckerei_und_Konditorei_--_2020_--_8569.jpg"
+    },
+    {
+      "id": "sicherheit",
+      "src": "assets/img/sicherheit.webp",
+      "topic": "sicherheit",
+      "era": "welt",
+      "title": "Hauptquartier der Vereinten Nationen",
+      "caption": "Der Sitz der Vereinten Nationen in New York: Ort internationaler Sicherheitspolitik.",
+      "alt": "Das Hauptquartier der Vereinten Nationen in New York.",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "artist": "Jakub Hałun",
+      "page": "https://commons.wikimedia.org/wiki/File:Headquarters_of_the_United_Nations,_New_York_City,_20231001_1103_1006.jpg"
+    },
+    {
+      "id": "digitalisierung",
+      "src": "assets/img/digitalisierung.webp",
+      "topic": "digitalisierung",
+      "era": "mitbestimmung",
+      "title": "Rechenzentrum",
+      "caption": "Rechenzentren speichern Daten – und werfen Fragen nach Datenschutz und Macht auf.",
+      "alt": "Serverreihen in einem Rechenzentrum mit blauem Licht.",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "BalticServers.com",
+      "page": "https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg"
+    },
+    {
+      "id": "verbraucher",
+      "src": "assets/img/verbraucher.webp",
+      "topic": "verbraucher",
+      "era": "wirtschaft",
+      "title": "Supermarkt",
+      "caption": "Ob Preise, Herkunft oder Werbung: Verbraucherinnen und Verbraucher treffen täglich Entscheidungen.",
+      "alt": "Blick in einen Supermarkt mit vollen Regalen.",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Triplec85",
+      "page": "https://commons.wikimedia.org/wiki/File:2022-02-03_REWE-Markt,_Pestalozziallee_3,_97941_Tauberbischofsheim_6.jpg"
+    },
+    {
+      "id": "ezb",
+      "src": "assets/img/ezb.webp",
+      "topic": "geld",
+      "era": "wirtschaft",
+      "title": "Europäische Zentralbank",
+      "caption": "Die Europäische Zentralbank in Frankfurt steuert die Geldpolitik des Euro.",
+      "alt": "Der Doppelturm der Europäischen Zentralbank in Frankfurt.",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Norbert Nagel",
+      "page": "https://commons.wikimedia.org/wiki/File:European_Central_Bank_Frankfurt_Germany_18_Feb_2023.jpg"
+    }
+  ],
+
   videos: [
     {
-      id: "was-ist-politik",
-      no: "01",
-      title: "Was ist Politik?",
-      sub: "Öffentliche Angelegenheiten, Interessen und die Kunst des Kompromisses – in gut anderthalb Minuten.",
-      dur: "1:21",
-      poster: "assets/videos/was-ist-politik.jpg",
-      src: "assets/videos/was-ist-politik.mp4",
-      topic: "was-ist-politik",
-      tags: ["Grundlagen", "Macht", "Kompromiss"]
+      "id": "was-ist-politik",
+      "no": "01",
+      "title": "Was ist Politik?",
+      "sub": "Öffentliche Angelegenheiten, Interessen und die Kunst des Kompromisses – in gut drei Minuten.",
+      "dur": "3:15",
+      "poster": "assets/videos/was-ist-politik.jpg",
+      "src": "assets/videos/was-ist-politik.mp4",
+      "topic": "was-ist-politik",
+      "tags": [
+        "Grundlagen",
+        "Macht",
+        "Kompromiss"
+      ],
+      "credits": [
+        {
+          "name": "Plenarsaal des Bundestages",
+          "artist": "escpeapalumni",
+          "license": "CC BY 2.0",
+          "page": "https://commons.wikimedia.org/wiki/File:Plenarsaal_des_Reichstagsgeb%C3%A4udes_rechts.jpg"
+        },
+        {
+          "name": "Demonstration in Berlin",
+          "artist": "C.Suthorn",
+          "license": "CC BY-SA 4.0",
+          "page": "https://commons.wikimedia.org/wiki/File:Gemeinsam_gegen_Polizeigesetze,_PKK-Verbot_und_Nationalismus_01.jpg"
+        }
+      ]
     },
     {
-      id: "bundestag",
-      no: "02",
-      title: "So funktioniert der Bundestag",
-      sub: "Welche Aufgaben das Parlament hat – von der Gesetzgebung bis zur Kontrolle der Regierung.",
-      dur: "1:18",
-      poster: "assets/videos/bundestag.jpg",
-      src: "assets/videos/bundestag.mp4",
-      topic: "politisches-system",
-      tags: ["Parlament", "Gesetzgebung", "Opposition"]
+      "id": "bundestag",
+      "no": "02",
+      "title": "So funktioniert der Bundestag",
+      "sub": "Wahl, Fraktionen, Gesetzgebung und Kontrolle – der Weg vom Entwurf zum Gesetz.",
+      "dur": "2:49",
+      "poster": "assets/videos/bundestag.jpg",
+      "src": "assets/videos/bundestag.mp4",
+      "topic": "politisches-system",
+      "tags": [
+        "Parlament",
+        "Gesetzgebung",
+        "Opposition"
+      ],
+      "credits": [
+        {
+          "name": "Reichstagsgebäude",
+          "artist": "Daniel Schwen",
+          "license": "CC BY-SA 4.0",
+          "page": "https://commons.wikimedia.org/wiki/File:Reichstag_pano.jpg"
+        },
+        {
+          "name": "Wahlurne",
+          "artist": "W.-D. Haberland",
+          "license": "CC BY-SA 4.0",
+          "page": "https://commons.wikimedia.org/wiki/File:Wahltonne_f%C3%BCr_die_Bundestagswahl_2017,_Zentrales_Wahlb%C3%BCro_im_Technischen_Rathaus_zu_Bochum_(01).jpg"
+        }
+      ]
     },
     {
-      id: "markt-und-preis",
-      no: "03",
-      title: "Markt und Preis",
-      sub: "Warum Preise steigen und fallen – und warum der Staat den Wettbewerb schützt.",
-      dur: "1:21",
-      poster: "assets/videos/markt-und-preis.jpg",
-      src: "assets/videos/markt-und-preis.mp4",
-      topic: "marktwirtschaft",
-      tags: ["Angebot", "Nachfrage", "Wettbewerb"]
+      "id": "markt-und-preis",
+      "no": "03",
+      "title": "Markt und Preis",
+      "sub": "Angebot, Nachfrage, Wettbewerb und die soziale Marktwirtschaft – mit Beispielen.",
+      "dur": "2:51",
+      "poster": "assets/videos/markt-und-preis.jpg",
+      "src": "assets/videos/markt-und-preis.mp4",
+      "topic": "marktwirtschaft",
+      "tags": [
+        "Angebot",
+        "Nachfrage",
+        "Wettbewerb"
+      ],
+      "credits": [
+        {
+          "name": "Wochenmarkt",
+          "artist": "Sebastian Wallroth",
+          "license": "CC BY 4.0",
+          "page": "https://commons.wikimedia.org/wiki/File:Wochenmarkt_Antonplatz_2020-10-10_003.jpg"
+        },
+        {
+          "name": "Bäckerei in Ahrweiler",
+          "artist": "Dietmar Rabich",
+          "license": "CC BY-SA 4.0",
+          "page": "https://commons.wikimedia.org/wiki/File:Ahrweiler,_Raths_B%C3%A4ckerei_und_Konditorei_--_2020_--_8569.jpg"
+        }
+      ]
     },
     {
-      id: "europa",
-      no: "04",
-      title: "Die Europäische Union",
-      sub: "Wer in Brüssel entscheidet, was der Binnenmarkt bedeutet und warum Europa deinen Alltag prägt.",
-      dur: "1:21",
-      poster: "assets/videos/europa.jpg",
-      src: "assets/videos/europa.mp4",
-      topic: "europa",
-      tags: ["EU", "Binnenmarkt", "Demokratie"]
+      "id": "europa",
+      "no": "04",
+      "title": "Die Europäische Union",
+      "sub": "Institutionen, Binnenmarkt, Euro und Krisen – wer in Brüssel entscheidet.",
+      "dur": "2:51",
+      "poster": "assets/videos/europa.jpg",
+      "src": "assets/videos/europa.mp4",
+      "topic": "europa",
+      "tags": [
+        "EU",
+        "Binnenmarkt",
+        "Demokratie"
+      ],
+      "credits": [
+        {
+          "name": "Europäisches Parlament",
+          "artist": "Diliff",
+          "license": "CC BY-SA 3.0",
+          "page": "https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg"
+        },
+        {
+          "name": "Europäische Zentralbank",
+          "artist": "Norbert Nagel",
+          "license": "CC BY-SA 4.0",
+          "page": "https://commons.wikimedia.org/wiki/File:European_Central_Bank_Frankfurt_Germany_18_Feb_2023.jpg"
+        }
+      ]
+    },
+    {
+      "id": "grundrechte",
+      "no": "05",
+      "title": "Grundrechte und Menschenwürde",
+      "sub": "Art. 1, Meinungsfreiheit, Grenzen und die Abwägung durch Gerichte.",
+      "dur": "2:40",
+      "poster": "assets/videos/grundrechte.jpg",
+      "src": "assets/videos/grundrechte.mp4",
+      "topic": "grundrechte",
+      "tags": [
+        "Menschenwürde",
+        "Meinungsfreiheit",
+        "Verhältnismäßigkeit"
+      ],
+      "credits": [
+        {
+          "name": "Demonstration in Berlin",
+          "artist": "C.Suthorn",
+          "license": "CC BY-SA 4.0",
+          "page": "https://commons.wikimedia.org/wiki/File:Gemeinsam_gegen_Polizeigesetze,_PKK-Verbot_und_Nationalismus_01.jpg"
+        },
+        {
+          "name": "Bundesverfassungsgericht",
+          "artist": "Eisensafran",
+          "license": "CC BY-SA 4.0",
+          "page": "https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg"
+        }
+      ]
+    },
+    {
+      "id": "geld",
+      "no": "06",
+      "title": "Geld und Inflation",
+      "sub": "Kaufkraft, Warenkorb, Leitzins und die Rolle der Europäischen Zentralbank.",
+      "dur": "2:39",
+      "poster": "assets/videos/geld.jpg",
+      "src": "assets/videos/geld.mp4",
+      "topic": "geld",
+      "tags": [
+        "Kaufkraft",
+        "Inflation",
+        "EZB"
+      ],
+      "credits": [
+        {
+          "name": "Euro-Banknoten und Münzen",
+          "artist": "Avij",
+          "license": "Public domain",
+          "page": "https://commons.wikimedia.org/wiki/File:Euro_coins_and_banknotes_(cropped).jpg"
+        },
+        {
+          "name": "Europäische Zentralbank",
+          "artist": "Norbert Nagel",
+          "license": "CC BY-SA 4.0",
+          "page": "https://commons.wikimedia.org/wiki/File:European_Central_Bank_Frankfurt_Germany_18_Feb_2023.jpg"
+        }
+      ]
     }
   ],
 
@@ -1221,16 +2237,20 @@ window.POWI = {
     { y: "1989", d: "Wende", t: "Der Fall der Berliner Mauer", x: "Nach Protesten und Montagsdemonstrationen öffnet die DDR die Grenzen. Die Mauer fällt, die Wiedervereinigung wird möglich. Die friedliche Revolution zeigt, wie Bürgerbewegungen Politik verändern können.", tag: "Ereignis", era: "demokratie", topic: "demokratie-rechtsstaat" },
     { y: "1990", d: "Wiedervereinigung", t: "Deutschland wird wieder ein Staat", x: "Die DDR tritt der Bundesrepublik bei. Das Grundgesetz gilt nun für ganz Deutschland. Die wirtschaftliche und soziale Angleichung der beiden Landesteile bleibt eine langfristige Aufgabe.", tag: "Ereignis", era: "demokratie", topic: "sozialstaat" },
     { y: "1992", d: "Europäische Integration", t: "Vertrag von Maastricht", x: "Die Europäische Union entsteht. Der Vertrag schafft eine gemeinsame Währung, eine gemeinsame Außenpolitik und eine Unionsbürgerschaft. Die EU wird damit mehr als eine reine Wirtschaftsgemeinschaft.", tag: "Europa", era: "welt", topic: "europa" },
+    { y: "1998", d: "Europäische Integration", t: "Die Europäische Zentralbank nimmt ihre Arbeit auf", x: "Die EZB in Frankfurt übernimmt die Geldpolitik für den Euro. Sie ist unabhängig von den Regierungen und soll die Preise stabil halten – eine der wichtigsten institutionellen Neuerungen der Währungsunion.", tag: "Europa", era: "wirtschaft", topic: "geld" },
     { y: "1999", d: "Europäische Integration", t: "Der Euro wird Buchgeld", x: "Elf Staaten führen den Euro als Buchwährung ein. Drei Jahre später kommt das Bargeld. Die gemeinsame Währung erleichtert Handel und Reisen, nimmt den Staaten aber auch einen Teil ihrer Geldpolitik.", tag: "Europa", era: "wirtschaft", topic: "europa" },
     { y: "2004", d: "Europäische Integration", t: "Die EU-Osterweiterung", x: "Zehn Staaten, vor allem aus Mittel- und Osteuropa, treten der EU bei. Der Binnenmarkt wächst, zugleich entstehen neue Spannungen um Löhne, Migration und Rechtsstaatlichkeit.", tag: "Europa", era: "welt", topic: "europa" },
     { y: "2008", d: "Finanzkrise", t: "Die Weltfinanzkrise", x: "Nach dem Zusammenbruch der US-Immobilienblase geraten Banken weltweit in Not. Staaten retten Banken mit Milliarden. Die Krise zeigt, wie eng Finanzmärkte verbunden sind – und wie teuer Marktversagen werden kann.", tag: "Wirtschaft", era: "wirtschaft", topic: "marktwirtschaft" },
     { y: "2009", d: "Europäische Integration", t: "Vertrag von Lissabon", x: "Die EU reformiert ihre Institutionen: Das Europäische Parlament wird gestärkt, ein ständiger Präsident des Europäischen Rates eingeführt und die Charta der Grundrechte verbindlich. Die EU wird handlungsfähiger – und komplexer.", tag: "Europa", era: "welt", topic: "europa" },
+    { y: "2015", d: "Gegenwart", t: "Der gesetzliche Mindestlohn startet", x: "In Deutschland gilt erstmals ein flächendeckender gesetzlicher Mindestlohn. Er soll existenzsichernde Löhne garantieren; Kritiker warnen vor Kosten für kleine Betriebe. Das Thema bleibt politisch umstritten.", tag: "Arbeit", era: "wirtschaft", topic: "arbeitsmarkt" },
     { y: "2015", d: "Gegenwart", t: "Pariser Klimaabkommen", x: "Fast alle Staaten verpflichten sich, die Erderwärmung deutlich unter zwei Grad zu halten. Die freiwilligen Zusagen werfen die Frage auf, wie verbindlich globale Gerechtigkeit sein kann.", tag: "Klima", era: "welt", topic: "globalisierung" },
     { y: "2015", d: "Gegenwart", t: "UN-Ziele für nachhaltige Entwicklung", x: "Die Staatengemeinschaft beschließt 17 SDGs: keine Armut, gute Bildung, sauberes Wasser, bezahlbare Energie, Klimaschutz. Die Ziele verbinden soziale, ökologische und wirtschaftliche Entwicklung.", tag: "Politik", era: "welt", topic: "globalisierung" },
     { y: "2016", d: "Gegenwart", t: "Brexit-Referendum", x: "Eine knappe Mehrheit der Briten stimmt für den Austritt aus der EU. 2020 verlässt das Vereinigte Königreich die Union. Der Brexit zeigt, wie umstritten die EU ist – und wie schwer ein Austritt wirtschaftlich ist.", tag: "Europa", era: "welt", topic: "europa" },
+    { y: "2018", d: "Gegenwart", t: "Die Datenschutz-Grundverordnung tritt in Kraft", x: "Die EU vereinheitlicht den Datenschutz. Unternehmen müssen Zwecke, Einwilligungen und Betroffenenrechte beachten. Der Streit um Cookies, Werbetracker und Plattformmacht beginnt erst richtig.", tag: "Digital", era: "mitbestimmung", topic: "digitalisierung" },
     { y: "2019", d: "Gegenwart", t: "Fridays for Future", x: "Schülerinnen und Schüler streiken weltweit für mehr Klimaschutz. Die Bewegung verschiebt die Debatte von individueller Schuld zu politischer Verantwortung und generationeller Gerechtigkeit.", tag: "Bewegung", era: "welt", topic: "globalisierung" },
     { y: "2020", d: "Gegenwart", t: "Die Corona-Pandemie", x: "Staaten schließen Grenzen, verhängen Lockdowns und stützen Wirtschaft und Gesundheitssysteme mit Milliarden. Die Krise zeigt, wie stark Staat, Märkte und globale Lieferketten voneinander abhängen.", tag: "Krise", era: "wirtschaft", topic: "sozialstaat" },
     { y: "2022", d: "Gegenwart", t: "Russlands Angriff auf die Ukraine", x: "Der Angriffskrieg verändert die europäische Sicherheitspolitik. Energiepreise steigen, Abhängigkeiten von russischem Gas werden sichtbar, und Deutschland diskutiert über Verteidigung und Zeitenwende.", tag: "Sicherheit", era: "welt", topic: "globalisierung" },
+    { y: "2023", d: "Gegenwart", t: "Das Lieferkettengesetz wird wirksam", x: "Große Unternehmen müssen Menschenrechts- und Umweltrisiken in ihren Lieferketten prüfen. Kritiker halten die Regeln für bürokratisch; Befürworter sehen darin einen Schritt zu fairer Globalisierung.", tag: "Wirtschaft", era: "welt", topic: "globalisierung" },
     { y: "2023", d: "Gegenwart", t: "Wahlrechtsreform in Deutschland", x: "Der Bundestag begrenzt seine Größe auf 630 Sitze und ändert die Sitzverteilung. Die Reform soll Überhangmandate verhindern – und wirft neue Fragen der Wahlgleichheit auf.", tag: "Recht", era: "mitbestimmung", topic: "wahlen" },
     { y: "2024", d: "Gegenwart", t: "Der EU AI Act tritt in Kraft", x: "Die EU verabschiedet das weltweit erste umfassende KI-Gesetz. Hochrisiko-Anwendungen unterliegen strengen Pflichten; bestimmte Praktiken wie sociales Scoring werden verboten.", tag: "Digital", era: "welt", topic: "europa" },
     { y: "2025", d: "Gegenwart", t: "Bundestagswahl und neue Regierung", x: "Nach dem Bruch der Ampelkoalition wählt Deutschland im Februar 2025 einen neuen Bundestag. CDU/CSU und SPD bilden eine Regierung. Die Wahl zeigt, wie schnell Mehrheiten kippen können.", tag: "Wahl", era: "mitbestimmung", topic: "wahlen" }
@@ -1358,6 +2378,36 @@ window.POWI = {
         { q: "Warum verbindet der Bericht Nachhaltigkeit mit Armut?", h: "Achte auf den zweiten Schlüsselbegriff.", a: "Wer arm ist, leidet stärker unter Umweltzerstörung und kann oft nicht umweltfreundlich handeln. Nachhaltigkeit verlangt deshalb beides: ökologische Tragfähigkeit und die Befriedigung von Grundbedürfnissen." },
         { q: "Was bedeutet „Grenzen“ in diesem Text?", h: "Es sind nicht nur natürliche Grenzen.", a: "Gemeint sind Grenzen der Belastbarkeit von Ökosystemen, aber auch Grenzen, die durch Technik und gesellschaftliche Organisation gesetzt werden. Beide können sich verändern." },
         { q: "Welcher Zielkonflikt steckt in dem Satz?", h: "Denke an Wirtschaftswachstum und Klimaschutz.", a: "Mehr Produktion kann Bedürfnisse befriedigen, aber Ressourcen verbrauchen. Nachhaltigkeit verlangt, beides gegeneinander abzuwägen – und nicht ein Ziel absolut zu setzen." }
+      ]
+    },
+    {
+      id: "ezb-preisstabilitaet",
+      type: "Zentralbanktext",
+      title: "Die EZB und die Preisstabilität",
+      intro: "Warum eine unabhängige Zentralbank den Wert des Geldes schützen soll.",
+      year: "2024",
+      era: "wirtschaft",
+      text: "Preisstabilität ist wichtig, weil sie den Wert des Geldes erhält. Bei stabilen Preisen können Menschen langfristig planen, Unternehmen investieren und Sparer darauf vertrauen, dass ihr Geld nicht unbemerkt an Wert verliert. Die Europäische Zentralbank strebt mittelfristig eine Inflationsrate von zwei Prozent an. Sie ist unabhängig von Regierungen und darf ihnen keine Kredite gewähren.",
+      cite: "sinngemäß nach der Europäischen Zentralbank, Preisstabilität (für den Unterricht gekürzt)",
+      tasks: [
+        { q: "Warum ist Preisstabilität mehr als ein technisches Ziel?", h: "Denke an Planung, Sparen und kleine Einkommen.", a: "Stabile Preise schaffen Planungssicherheit und schützen die Kaufkraft. Besonders Menschen mit kleinen Einkommen und Ersparnissen leiden unter hoher Inflation." },
+        { q: "Warum ist die Unabhängigkeit der Zentralbank wichtig?", h: "Was könnten Regierungen mit billigem Geld tun?", a: "Unabhängigkeit verhindert, dass Regierungen die Geldpolitik für kurzfristige politische Ziele nutzen, etwa zur Finanzierung von Wahlgeschenken. Zugleich bleibt die Zentralbank rechenschaftspflichtig." },
+        { q: "Wo stößt die Zwei-Prozent-Marke an Grenzen?", h: "Inflation trifft Haushalte unterschiedlich.", a: "Der Durchschnitt verdeckt, dass Mieten, Energie oder Lebensmittel für manche Haushalte stärker steigen. Außerdem kann Geldpolitik Angebotsprobleme wie Energieknappheit nicht direkt lösen." }
+      ]
+    },
+    {
+      id: "un-charta",
+      type: "Völkerrecht",
+      title: "Die Charta der Vereinten Nationen",
+      intro: "Die Gründungsurkunde der UN – zwischen Friedensversprechen und Vetorecht.",
+      year: "1945",
+      era: "welt",
+      text: "Die Vereinten Nationen setzen sich zum Ziel, den Weltfrieden und die internationale Sicherheit zu wahren und zu diesem Zweck wirksame kollektive Maßnahmen zur Verhütung und Beseitigung von Friedensbedrohungen zu ergreifen. Sie beruhen auf dem Grundsatz der souveränen Gleichheit aller Mitglieder. Alle Mitglieder unterlassen jede Drohung mit oder Anwendung von Gewalt, die sich gegen die territoriale Unversehrtheit oder politische Unabhängigkeit eines Staates richtet.",
+      cite: "Charta der Vereinten Nationen, Art. 1 und 2 (übersetzt und gekürzt)",
+      tasks: [
+        { q: "Warum stehen Souveränität und Friedenssicherung in einem Spannungsverhältnis?", h: "Die UN dürfen Staaten nicht einfach zwingen.", a: "Die UN sollen Frieden sichern, müssen aber die Souveränität ihrer Mitglieder achten. Deshalb sind ihre Mittel begrenzt: Sie können vermitteln und Sanktionen beschließen, aber nicht gegen den Willen mächtiger Staaten handeln." },
+        { q: "Was bedeutet das Gewaltverbot – und welche Ausnahme kennt die Charta?", h: "Denke an Selbstverteidigung und Sicherheitsratsbeschlüsse.", a: "Staaten dürfen keine Gewalt gegen andere Staaten anwenden. Ausnahmen sind Selbstverteidigung und Maßnahmen, die der Sicherheitsrat autorisiert. Beide Ausnahmen sind umstritten und werden oft politisch ausgelegt." },
+        { q: "Warum blockiert das Vetorecht viele Beschlüsse?", h: "Wer sitzt im Sicherheitsrat?", a: "Jedes ständige Mitglied kann einen Beschluss verhindern. Wenn eine Großmacht eigene Interessen bedroht sieht, blockiert sie Maßnahmen – selbst bei schweren Menschenrechtsverletzungen." }
       ]
     }
   ],
@@ -1605,7 +2655,39 @@ window.POWI = {
     { t: "Zivilgesellschaft", d: "Vereine, Verbände, Initiativen und Bewegungen, die öffentliche Anliegen organisieren – zwischen Staat und Markt.", era: "mitbestimmung" },
     { t: "Solidarität", d: "Die Bereitschaft, Lasten gemeinsam zu tragen und für andere einzustehen.", era: "wirtschaft" },
     { t: "Steuer", d: "Eine Abgabe an den Staat ohne direkte Gegenleistung; sie finanziert öffentliche Aufgaben.", era: "wirtschaft" },
-    { t: "Staatsverschuldung", d: "Die Summe der Schulden, die ein Staat bei Gläubigern aufgenommen hat.", era: "wirtschaft" }
+    { t: "Staatsverschuldung", d: "Die Summe der Schulden, die ein Staat bei Gläubigern aufgenommen hat.", era: "wirtschaft" },
+    { t: "Geld", d: "Allgemein anerkanntes Tauschmittel, Recheneinheit und Wertspeicher – Grundlage moderner Wirtschaft.", era: "wirtschaft" },
+    { t: "Kaufkraft", d: "Die Menge an Gütern, die man für einen bestimmten Geldbetrag kaufen kann.", era: "wirtschaft" },
+    { t: "Preisniveau", d: "Der durchschnittliche Preis aller Güter und Dienstleistungen in einer Volkswirtschaft.", era: "wirtschaft" },
+    { t: "Deflation", d: "Ein anhaltender Rückgang des allgemeinen Preisniveaus; kann Konsum und Investitionen bremsen.", era: "wirtschaft" },
+    { t: "Warenkorb", d: "Die repräsentative Auswahl an Gütern und Dienstleistungen, mit der Inflation gemessen wird.", era: "wirtschaft" },
+    { t: "Leitzins", d: "Zinssatz der Zentralbank für Kredite an Geschäftsbanken; beeinflusst Kredite, Sparen und Nachfrage.", era: "wirtschaft" },
+    { t: "Europäische Zentralbank", d: "Die Zentralbank der Eurozone mit Sitz in Frankfurt; vorrangiges Ziel ist Preisstabilität.", era: "wirtschaft" },
+    { t: "Arbeitsmarkt", d: "Das Zusammentreffen von Angebot an und Nachfrage nach Arbeitskraft.", era: "wirtschaft" },
+    { t: "Arbeitslosigkeit", d: "Die Situation, in der Menschen ohne Beschäftigung Arbeit suchen.", era: "wirtschaft" },
+    { t: "Duale Ausbildung", d: "Berufsausbildung im Betrieb und in der Berufsschule mit anerkanntem Abschluss.", era: "wirtschaft" },
+    { t: "Fachkräftemangel", d: "Knappheit an qualifizierten Arbeitskräften in bestimmten Berufen oder Regionen.", era: "wirtschaft" },
+    { t: "Wertschöpfung", d: "Der Unterschied zwischen dem Wert der verkauften Leistung und den eingekauften Vorleistungen.", era: "wirtschaft" },
+    { t: "Gewinn", d: "Der Überschuss, der bleibt, wenn ein Unternehmen mehr einnimmt als es ausgibt.", era: "wirtschaft" },
+    { t: "Investition", d: "Der Einsatz von Geld oder Ressourcen, um künftige Erträge oder Produktionsmöglichkeiten zu schaffen.", era: "wirtschaft" },
+    { t: "Produktivität", d: "Das Verhältnis von produziertem Ergebnis zu eingesetzten Mitteln wie Arbeit oder Kapital.", era: "wirtschaft" },
+    { t: "GmbH", d: "Gesellschaft mit beschränkter Haftung: Kapitalgesellschaft, bei der Gesellschafter grundsätzlich nur mit ihrer Einlage haften.", era: "wirtschaft" },
+    { t: "Aktiengesellschaft", d: "Kapitalgesellschaft, deren Grundkapital in Aktien zerlegt ist und die Kapital von vielen Eigentümern sammeln kann.", era: "wirtschaft" },
+    { t: "Kleine und mittlere Unternehmen", d: "Betriebe unterhalb bestimmter Größenkriterien; sie stellen die Mehrheit der deutschen Unternehmen.", era: "wirtschaft" },
+    { t: "Souveränität", d: "Die Unabhängigkeit eines Staates nach innen und außen.", era: "welt" },
+    { t: "Sicherheitsrat", d: "Zentrales UN-Organ für Frieden und Sicherheit; fünf ständige Mitglieder mit Vetorecht.", era: "welt" },
+    { t: "Vetorecht", d: "Das Recht eines ständigen Sicherheitsratsmitglieds, einen Beschluss zu blockieren.", era: "welt" },
+    { t: "Friedensmission", d: "Eine von der UN autorisierte Mission, die Frieden sichern, Menschen schützen oder Konflikte vermitteln soll.", era: "welt" },
+    { t: "Bündnis", d: "Ein Vertrag zwischen Staaten zur gegenseitigen Unterstützung, im Fall der NATO auch militärisch.", era: "welt" },
+    { t: "Digitalisierung", d: "Die zunehmende Durchdringung von Wirtschaft, Staat und Alltag mit digitalen Technologien und Daten.", era: "mitbestimmung" },
+    { t: "Personenbezogene Daten", d: "Alle Informationen, die sich auf eine identifizierbare Person beziehen.", era: "mitbestimmung" },
+    { t: "DSGVO", d: "Datenschutz-Grundverordnung der EU; regelt Erhebung, Verarbeitung und Nutzung personenbezogener Daten.", era: "mitbestimmung" },
+    { t: "Informationelle Selbstbestimmung", d: "Das Recht, grundsätzlich selbst über die Verwendung der eigenen Daten zu entscheiden.", era: "mitbestimmung" },
+    { t: "Plattform", d: "Digitaler Dienst, auf dem Nutzer Inhalte erstellen, teilen und konsumieren – oft werbefinanziert.", era: "mitbestimmung" },
+    { t: "Greenwashing", d: "Die umweltfreundlichere Darstellung eines Produkts oder Unternehmens ohne ausreichende Grundlage.", era: "wirtschaft" },
+    { t: "Verbraucherschutz", d: "Regeln und Institutionen, die Verbraucher vor Gefahren, Täuschung und Benachteiligung schützen.", era: "wirtschaft" },
+    { t: "Widerrufsrecht", d: "Das Recht, einen Vertrag innerhalb einer Frist ohne Angabe von Gründen zu widerrufen – etwa bei vielen Online-Käufen.", era: "wirtschaft" },
+    { t: "Siegel", d: "Ein Zeichen, das bestimmte Eigenschaften eines Produkts kennzeichnet – von Bio bis Fairtrade.", era: "wirtschaft" }
   ],
 
   quotes: [

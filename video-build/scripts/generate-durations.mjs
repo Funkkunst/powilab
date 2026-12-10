@@ -4,7 +4,7 @@ import { execFileSync } from "node:child_process";
 
 const root = process.cwd();
 const videoRoot = path.resolve(root, "video-build");
-const videos = ["was-ist-politik", "bundestag", "markt-und-preis", "europa"];
+const videos = ["was-ist-politik", "bundestag", "markt-und-preis", "europa", "grundrechte", "geld"];
 const rows = [];
 
 for (const video of videos) {

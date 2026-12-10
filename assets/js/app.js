@@ -41,6 +41,7 @@
     return dayKey(d);
   }
   function topicById(id) { return D.topics.find(function (t) { return t.id === id; }); }
+  function mediaById(id) { return (D.media || []).find(function (m) { return m.id === id; }); }
   function eraOf(id) { return D.eras[id] || D.eras.demokratie; }
   function eraVars(eraId) {
     const e = eraOf(eraId);
@@ -96,12 +97,18 @@
     leaf: '<path d="M5 19C5 11 10 5 20 4c0 10-6 15-13 15z"/><path d="M4 20c2-5 5-8 9-10"/>',
     heart: '<path d="M12 20s-7-4.3-7-9a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 4.7-7 9-7 9z"/>',
     cpu: '<rect x="7" y="7" width="10" height="10" rx="2"/><rect x="10" y="10" width="4" height="4"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/>',
-    dove: '<path d="M3 14c4 0 6-2 8-5 2 4 5 5 9 5-2 4-5 6-9 6-4 0-7-2-8-6z"/><path d="M11 9 9 5l3 1"/>'
+    dove: '<path d="M3 14c4 0 6-2 8-5 2 4 5 5 9 5-2 4-5 6-9 6-4 0-7-2-8-6z"/><path d="M11 9 9 5l3 1"/>',
+    coins: '<circle cx="9" cy="9" r="5"/><path d="M14 18a5 5 0 1 0 0-10"/><path d="M7 9h2M9 7v4"/>',
+    briefcase: '<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5h8v2M3 12h18M10 12v2h4v-2"/>',
+    store: '<path d="M4 10v10h16V10M3 10l2-6h14l2 6"/><path d="M9 20v-5h6v5"/>',
+    cart: '<circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M3 4h2l2.5 12h11L21 8H6"/>'
   };
   const ICON_ALIAS = {
     "was-ist-politik": "compass", "grundrechte": "shield", "demokratie-rechtsstaat": "columns",
     "politisches-system": "building", "wahlen": "vote", "medien": "megaphone",
-    "marktwirtschaft": "factory", "sozialstaat": "scale", "europa": "globe", "globalisierung": "leaf"
+    "marktwirtschaft": "factory", "sozialstaat": "scale", "europa": "globe", "globalisierung": "leaf",
+    "geld": "coins", "arbeitsmarkt": "briefcase", "unternehmen": "store",
+    "sicherheit": "shield", "digitalisierung": "cpu", "verbraucher": "cart"
   };
   function icon(name, cls) {
     name = ICON_ALIAS[name] || name;
@@ -339,14 +346,38 @@
       "</a>";
   }
 
+  function mediaTeaser(m) {
+    return '<a class="media-teaser" href="#/mediathek" style="' + eraVars(m.era) + '">' +
+      '<span class="media-thumb"><img src="' + esc(m.src) + '" alt="' + esc(m.alt) + '" decoding="async"></span>' +
+      "<b>" + esc(m.title) + "</b><small>" + esc(m.caption) + "</small>" +
+      "</a>";
+  }
+
+  function mediaCard(m) {
+    return '<figure class="media-card" style="' + eraVars(m.era) + '">' +
+      '<div class="media-img"><img src="' + esc(m.src) + '" alt="' + esc(m.alt) + '" decoding="async"></div>' +
+      '<figcaption><b>' + esc(m.title) + "</b><span>" + esc(m.caption) + "</span>" +
+      '<a class="media-credit" href="' + esc(m.page) + '" target="_blank" rel="noopener">' + esc(m.artist) + " · " + esc(m.license) + " · Wikimedia Commons ↗</a></figcaption></figure>";
+  }
+
+  function topicFigure(t) {
+    const m = t.image ? mediaById(t.image) : null;
+    if (!m) return "";
+    return '<section class="section tight" style="padding-top:0"><div class="container">' +
+      '<figure class="topic-figure"><img src="' + esc(m.src) + '" alt="' + esc(m.alt) + '" decoding="async">' +
+      '<figcaption><span>' + esc(m.caption) + "</span>" +
+      '<a href="' + esc(m.page) + '" target="_blank" rel="noopener">' + esc(m.artist) + " · " + esc(m.license) + " ↗</a></figcaption></figure>" +
+      "</div></section>";
+  }
+
   /* ---------------- Videos ---------------- */
 
   function renderVideos() {
     return '<div class="page">' +
       '<section class="page-hero"><div class="container">' +
         '<div class="crumbs"><a href="#/">Start</a><span class="sep">/</span><span>Videos</span></div>' +
-        '<p class="eyebrow">Lernvideos · 4 Folgen</p><h1>Erst sehen, dann <em>verstehen</em></h1>' +
-        '<p class="lead">Vier kurze Filme mit deutscher Stimme: Politik, Bundestag, Markt und Europäische Union. Zusammen gut fünf Minuten – und zu jeder Folge gibt es die passenden Übungen.</p>' +
+        '<p class="eyebrow">Lernvideos · ' + D.videos.length + ' Folgen</p><h1>Erst sehen, dann <em>verstehen</em></h1>' +
+        '<p class="lead">Sechs Filme mit deutscher Stimme: Politik, Bundestag, Markt, EU, Grundrechte und Geld. Zusammen rund siebzehn Minuten – und zu jeder Folge gibt es die passenden Übungen.</p>' +
         '<div class="video-note">' + icon("play") + " Alle Filme im 16:9-Format · mit deutscher Stimme · werbefrei</div>" +
       "</div></section>" +
       '<section class="section tight"><div class="container">' +
@@ -364,6 +395,78 @@
             "</div></article>";
         }).join("") + "</div>" +
         '<div class="video-foot"><p class="small muted">Die Filme laufen direkt im Browser. Keine Anmeldung, kein Tracking, keine externen Player.</p><a class="btn btn-ghost small" href="#/themen">Zu den Themen ' + icon("arrow") + "</a></div>" +
+      "</div></section>" +
+    "</div>";
+  }
+
+  /* ---------------- Mediathek ---------------- */
+
+  let mediaEra = "all";
+
+  function renderMediathek() {
+    const chips = [{ id: "all", name: "Alle" }].concat(Object.keys(D.eras).map(function (k) {
+      return { id: k, name: D.eras[k].name };
+    })).map(function (c) {
+      return '<button class="filter-chip' + (mediaEra === c.id ? " active" : "") + '" type="button" data-era="' + c.id + '">' + esc(c.name) + "</button>";
+    }).join("");
+    return '<div class="page">' +
+      '<section class="page-hero"><div class="container">' +
+        '<div class="crumbs"><a href="#/">Start</a><span class="sep">/</span><span>Mediathek</span></div>' +
+        '<p class="eyebrow">Bilder & Medien</p><h1>Frei nutzbare <em>Motive</em></h1>' +
+        '<p class="lead">Fotos aus Wikimedia Commons und sechs eigene Lernfilme – für Unterricht, Referate und eigene Materialien. Zu jedem Bild stehen Urheber, Lizenz und Quelle; bitte beim Weiterverwenden angeben.</p>' +
+        '<div class="media-note">' + icon("check") + " CC-lizenziert oder gemeinfrei · Quellenangabe auf der Bildnachweis-Seite</div>" +
+        '<div class="filter-bar">' + chips + "</div>" +
+      "</div></section>" +
+      '<section class="section tight"><div class="container">' +
+        '<div class="media-grid" id="mediaGrid">' + D.media.map(function (m) {
+          return '<div class="media-wrap" data-era="' + m.era + '">' + mediaCard(m) + "</div>";
+        }).join("") + "</div>" +
+        '<div class="empty-note hidden" id="mediaEmpty">Kein Bild in diesem Feld.</div>' +
+        '<p class="small muted mt-24">Alle Motive stammen von Wikimedia Commons. Die vollständigen Nachweise findest du unter <a class="text-link" href="#/bildnachweise">Bildnachweise ' + icon("arrow") + "</a>.</p>" +
+      "</div></section>" +
+      '<section class="section alt"><div class="container">' +
+        sectionHead("Lernvideos", "Sechs Filme <em>zum Thema</em>", "Alle Filme sind eigene PoWiLab-Produktionen und dürfen im Unterricht gezeigt werden – mit Sprecher, Kapiteln und passenden Übungen.", "#/videos", "Alle Videos") +
+        '<div class="video-strip">' + D.videos.map(videoTeaser).join("") + "</div>" +
+      "</div></section>" +
+    "</div>";
+  }
+
+  function mountMediathek() {
+    $$(".filter-chip").forEach(function (b) {
+      b.addEventListener("click", function () {
+        mediaEra = b.dataset.era;
+        $$(".filter-chip").forEach(function (x) { x.classList.toggle("active", x === b); });
+        let n = 0;
+        $$(".media-wrap").forEach(function (w) {
+          const show = mediaEra === "all" || w.dataset.era === mediaEra;
+          w.hidden = !show;
+          if (show) n++;
+        });
+        $("#mediaEmpty").classList.toggle("hidden", n > 0);
+      });
+    });
+  }
+
+  function renderBildnachweise() {
+    const rows = D.media.map(function (m) {
+      return '<li><b>' + esc(m.title) + "</b> – " + esc(m.artist) + " · " + esc(m.license) +
+        ' · <a href="' + esc(m.page) + '" target="_blank" rel="noopener">Quelle bei Wikimedia Commons ↗</a></li>';
+    }).join("");
+    const videoRows = D.videos.filter(function (v) { return v.credits && v.credits.length; }).map(function (v) {
+      return '<li><b>Film „' + esc(v.title) + "“</b><ul>" + v.credits.map(function (c) {
+        return "<li>" + esc(c.name) + " – " + esc(c.artist) + " · " + esc(c.license) + ' · <a href="' + esc(c.page) + '" target="_blank" rel="noopener">Quelle ↗</a></li>';
+      }).join("") + "</ul></li>";
+    }).join("");
+    return '<div class="page">' +
+      '<section class="page-hero"><div class="container">' +
+        '<div class="crumbs"><a href="#/">Start</a><span class="sep">/</span><span>Bildnachweise</span></div>' +
+        '<p class="eyebrow">Rechte & Quellen</p><h1>Bild- und <em>Videonachweise</em></h1>' +
+        '<p class="lead">Alle externen Motive sind unter Creative-Commons-Lizenzen oder gemeinfrei verfügbar. Die Angaben gelten auch für bearbeitete Fassungen (z. B. zugeschnitten oder als WebP gespeichert).</p>' +
+      "</div></section>" +
+      '<section class="section tight"><div class="container">' +
+        '<div class="panel"><h2 style="font-family:var(--display);font-size:24px;letter-spacing:-.03em">Bilder</h2><ul class="credit-list">' + rows + "</ul></div>" +
+        (videoRows ? '<div class="panel mt-16"><h2 style="font-family:var(--display);font-size:24px;letter-spacing:-.03em">Bilder in den Lernvideos</h2><ul class="credit-list">' + videoRows + "</ul></div>" : "") +
+        '<p class="small muted mt-16">Die Lernvideos selbst, ihre Grafiken und Sprechertexte sind eigene Arbeiten von PoWiLab. Die Website nutzt keine Tracker und lädt keine Inhalte von fremden Servern nach.</p>' +
       "</div></section>" +
     "</div>";
   }
@@ -405,7 +508,7 @@
           '<p class="lead">Wer entscheidet, was in Deutschland gilt? Warum kostet ein Brot, was es kostet? Und was hat dein Handy mit Bergbau in Chile zu tun? Erklärungen, Quellen, Streitfragen und Training – klar, kontrovers und ohne Anmeldung.</p>' +
           '<div class="hero-cta"><a class="btn btn-primary" href="#/themen">' + icon("play") + " Themen starten</a>" +
           '<a class="btn btn-ghost" href="#/streit">' + icon("compass") + " Streitfrage öffnen</a></div>" +
-          '<div class="hero-stats"><span><b>' + D.topics.length + "</b> Themen</span><span><b>" + qs.length + "</b> Quizfragen</span><span><b>" + D.sources.length + "</b> Quellen</span><span><b>" + D.dilemmas.length + "</b> Streitfälle</span></div>" +
+          '<div class="hero-stats"><span><b>' + D.topics.length + "</b> Themen</span><span><b>" + qs.length + "</b> Quizfragen</span><span><b>" + D.media.length + "</b> Bilder</span><span><b>" + D.videos.length + "</b> Filme</span><span><b>" + D.dilemmas.length + "</b> Streitfälle</span></div>" +
         "</div>" +
         '<div class="hero-visual">' +
           '<span class="chip chip-1">Macht</span><span class="chip chip-2">Freiheit</span><span class="chip chip-3">Gerechtigkeit</span>' +
@@ -442,8 +545,13 @@
         "</div>" +
       "</div></section>" +
 
+      '<section class="section alt"><div class="container">' +
+        sectionHead("Bilder & Medien", "Frei nutzbare <em>Motive</em>", "Fotos von Bundestag, EU, Märkten und Rechenzentren – für Unterricht, Referate und eigene Materialien, mit vollständigem Bildnachweis.", "#/mediathek", "Zur Mediathek") +
+        '<div class="media-strip">' + D.media.slice(0, 4).map(mediaTeaser).join("") + "</div>" +
+      "</div></section>" +
+
       '<section class="section"><div class="container">' +
-        sectionHead("Lernvideos", "Erst sehen, dann <em>verstehen</em>", "Vier kurze Folgen mit deutscher Stimme: Politik, Bundestag, Markt und EU. Zusammen gut fünf Minuten.", "#/videos", "Alle Videos") +
+        sectionHead("Lernvideos", "Erst sehen, dann <em>verstehen</em>", "Sechs Filme mit deutscher Stimme: Politik, Bundestag, Markt, EU, Grundrechte und Geld. Zusammen rund siebzehn Minuten.", "#/videos", "Alle Videos") +
         '<div class="video-strip">' + D.videos.map(videoTeaser).join("") + "</div>" +
       "</div></section>" +
 
@@ -497,7 +605,7 @@
       '<section class="page-hero"><div class="container">' +
         '<div class="crumbs"><a href="#/">Start</a><span class="sep">/</span><span>Themen</span></div>' +
         '<p class="eyebrow">Klasse 9 · G9</p><h1>Alle Themen im <em>Überblick</em></h1>' +
-        '<p class="lead">Zehn Themen, vier Felder. Wähle einen Schwerpunkt oder filtere nach Feld.</p>' +
+        '<p class="lead">' + D.topics.length + ' Themen, vier Felder. Wähle einen Schwerpunkt oder filtere nach Feld.</p>' +
         '<div class="filter-bar">' + chips + '<div class="search-wrap">' + icon("search") + '<input id="topicSearch" type="search" placeholder="Thema suchen …" aria-label="Themen durchsuchen"></div></div>' +
       "</div></section>" +
       '<section class="section tight"><div class="container">' +
@@ -572,6 +680,8 @@
         }).join("") + '</ul><div class="progress-row"><div class="pr-top"><span>Dein Fortschritt</span><b>' + p + '%</b></div><div class="progress-bar"><i style="width:' + p + '%"></i></div></div></aside>' +
         "</div>" +
       "</div></section>" +
+
+      topicFigure(t) +
 
       '<section class="section tight"><div class="container lesson-layout">' +
         '<div class="lesson-main">' + sections +
@@ -1255,6 +1365,14 @@
       html = renderVideos();
       mount = function () {};
       title = "Lernvideos · PoWiLab";
+    } else if (path === "mediathek") {
+      html = renderMediathek();
+      mount = mountMediathek;
+      title = "Mediathek · PoWiLab";
+    } else if (path === "bildnachweise") {
+      html = renderBildnachweise();
+      mount = function () {};
+      title = "Bildnachweise · PoWiLab";
     } else if (path === "quellen") {
       html = renderQuellen();
       mount = mountQuellen;
