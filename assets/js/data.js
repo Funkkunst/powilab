@@ -10,7 +10,7 @@ window.POWI = {
     title: "PoWiLab",
     grade: "Klasse 9 · G9",
     tagline: "Mitreden. Mitgestalten. Mitrechnen.",
-    version: "1.0"
+    version: "2.0"
   },
 
   eras: {

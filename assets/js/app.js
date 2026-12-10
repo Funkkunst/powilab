@@ -392,9 +392,10 @@
               "<p>" + esc(v.sub) + "</p>" +
               '<div class="video-tags">' + v.tags.map(function (tag) { return "<span>" + esc(tag) + "</span>"; }).join("") + "</div>" +
               (t ? '<a class="text-link" href="#/thema/' + t.id + '">Passend üben: ' + esc(t.title) + " " + icon("arrow") + "</a>" : "") +
+              '<a class="text-link video-download" href="' + esc(v.src) + '" download>Film herunterladen (MP4) ' + icon("arrow") + "</a>" +
             "</div></article>";
         }).join("") + "</div>" +
-        '<div class="video-foot"><p class="small muted">Die Filme laufen direkt im Browser. Keine Anmeldung, kein Tracking, keine externen Player.</p><a class="btn btn-ghost small" href="#/themen">Zu den Themen ' + icon("arrow") + "</a></div>" +
+        '<div class="video-foot"><p class="small muted">Die Filme laufen direkt im Browser. Keine Anmeldung, kein Tracking, keine externen Player. <a class="text-link" href="#/bildnachweise">Bilder & Lizenzen ' + icon("arrow") + '</a></p><a class="btn btn-ghost small" href="#/themen">Zu den Themen ' + icon("arrow") + "</a></div>" +
       "</div></section>" +
     "</div>";
   }
