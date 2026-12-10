@@ -1,0 +1,54 @@
+{
+  "voiceId": "60UU378MZ8YbeLyaF7TI",
+  "model": "eleven_multilingual_v2",
+  "videos": [
+    {
+      "id": "was-ist-politik",
+      "segments": [
+        { "id": "s1", "text": "Politik ist kein Zuschauersport. Sie beginnt im Alltag: bei der Frage, ob eine Straße gebaut wird, wie die Schule finanziert wird und wer entscheidet, was für alle gilt." },
+        { "id": "s2", "text": "Politik meint die verbindlichen Regeln des Zusammenlebens. Privat ist, was nur mich betrifft. Öffentlich ist, was viele betrifft. Und genau dort beginnt der Streit über die richtige Lösung." },
+        { "id": "s3", "text": "Fachleute unterscheiden drei Seiten: die Form mit Verfassung und Parlament, den Prozess des Ringens um Mehrheiten und den Inhalt, also die konkrete Sachfrage." },
+        { "id": "s4", "text": "Interessen prallen aufeinander. Eine Familie braucht bezahlbare Mieten, ein Vermieter möchte Rendite, die Stadt will Wohnraum schaffen. Politik muss diese Interessen sichtbar machen und zu einer Entscheidung bringen." },
+        { "id": "s5", "text": "Macht heißt, Themen auf die Tagesordnung zu setzen und Entscheidungen durchzusetzen. Kompromiss heißt, unterschiedliche Interessen so zu verbinden, dass eine tragfähige Regel entsteht." },
+        { "id": "s6", "text": "In einer Demokratie entscheidet die Mehrheit. Aber Grundrechte, Gerichte und freie Wahlen begrenzen ihre Macht. Das unterscheidet Demokratie von bloßer Herrschaft der Zahl." },
+        { "id": "s7", "text": "Auf PoWiLab warten zehn Themen, sechzig Fragen und sechs Streitfragen. Politik verstehen, am besten sofort." }
+      ]
+    },
+    {
+      "id": "bundestag",
+      "segments": [
+        { "id": "s1", "text": "Der Bundestag ist die Volksvertretung Deutschlands. Seit der Wahlrechtsreform hat er regulär sechshundertdreißig Sitze. Hier werden Gesetze beschlossen und die Regierung kontrolliert." },
+        { "id": "s2", "text": "Die Abgeordneten sind nur ihrem Gewissen unterworfen. In der Praxis organisieren sie sich in Fraktionen. Die Opposition hat die Aufgabe, Alternativen aufzuzeigen und die Regierung zu kritisieren." },
+        { "id": "s3", "text": "Der Bundestag beschließt Gesetze, kontrolliert die Regierung, entscheidet über den Haushalt und wählt den Bundeskanzler. Ohne Parlament läuft in der deutschen Demokratie nichts." },
+        { "id": "s4", "text": "Ein Gesetz beginnt meist als Regierungsentwurf. Der Bundesrat nimmt Stellung, Ausschüsse beraten, der Bundestag debattiert und stimmt ab. Danach entscheidet der Bundesrat erneut." },
+        { "id": "s5", "text": "Der Bundesrat vertritt die sechzehn Länder mit neunundsechzig Stimmen. Bei Zustimmungsgesetzen kann er blockieren. So teilen sich Bund und Länder die Macht." },
+        { "id": "s6", "text": "Der Bundespräsident prüft und unterschreibt das Gesetz. Danach wird es im Bundesgesetzblatt verkündet. Gegen das Gesetz kann das Bundesverfassungsgericht angerufen werden." },
+        { "id": "s7", "text": "Teste dein Wissen auf PoWiLab: Bundestag, Bundesrat und der Weg eines Gesetzes, mit Quiz und Quellen." }
+      ]
+    },
+    {
+      "id": "markt-und-preis",
+      "segments": [
+        { "id": "s1", "text": "Der Preis ist ein Signal. Er zeigt Anbietern, was sich zu produzieren lohnt, und Käufern, was sie sich leisten können. Märkte koordinieren Millionen Entscheidungen ohne Zentrale." },
+        { "id": "s2", "text": "Steigt die Nachfrage und das Angebot bleibt gleich, steigt der Preis. Sinkt die Nachfrage, sinkt er. So bringen sich Angebot und Nachfrage in ein Gleichgewicht, jedenfalls in der Theorie." },
+        { "id": "s3", "text": "Wettbewerb soll Anbieter dazu bringen, besser und günstiger zu werden. Bei einem Monopol gibt es keine Alternative. Bei einem Kartell sprechen Anbieter Preise ab. Beides schadet Verbrauchern." },
+        { "id": "s4", "text": "Deshalb greift der Staat ein: Das Kartellamt verbietet Preisabsprachen und prüft Fusionen. Verbraucherschutz und Umweltauflagen sollen verhindern, dass Wettbewerb auf Kosten anderer geht." },
+        { "id": "s5", "text": "Die soziale Marktwirtschaft verbindet freien Wettbewerb mit sozialem Ausgleich. Der Staat schützt den Wettbewerb und die Schwachen, ohne die Preise zentral festzulegen." },
+        { "id": "s6", "text": "Unternehmen kombinieren Arbeit, Kapital, Boden und Wissen. Gewerkschaften und Arbeitgeberverbände verhandeln Tarifverträge. Betriebsräte vertreten die Beschäftigten im Betrieb." },
+        { "id": "s7", "text": "Auf PoWiLab kannst du Märkte, Preise und die soziale Marktwirtschaft mit sechzig Fragen trainieren." }
+      ]
+    },
+    {
+      "id": "europa",
+      "segments": [
+        { "id": "s1", "text": "Die Europäische Union ist kein ferner Verein. Sie bestimmt, wie dein Handy geladen wird, welche Daten Unternehmen speichern dürfen und wie sauber das Wasser sein muss." },
+        { "id": "s2", "text": "Siebenundzwanzig Staaten haben sich zusammengeschlossen. Aus der Montanunion nach dem Zweiten Weltkrieg wurden die Europäischen Gemeinschaften und schließlich die Europäische Union." },
+        { "id": "s3", "text": "Die Kommission schlägt Gesetze vor. Das Europäische Parlament wird direkt gewählt und entscheidet mit. Der Rat der EU besteht aus den Fachministern der Mitgliedstaaten." },
+        { "id": "s4", "text": "Der Europäische Rat legt die Leitlinien fest, der Europäische Gerichtshof wacht über das Recht, die Zentralbank über den Euro. Europäische Richtlinien müssen in nationales Recht umgesetzt werden." },
+        { "id": "s5", "text": "Der Binnenmarkt beruht auf vier Freiheiten: Waren, Personen, Dienstleistungen und Kapital. Das schafft Auswahl und günstigere Preise, verlangt aber gemeinsame Standards." },
+        { "id": "s6", "text": "Die EU ist umstritten: Bürokratie und Macht der Kommission auf der einen Seite, Frieden und gemeinsame Problemlösung auf der anderen. Der Brexit zeigt, wie eng beides zusammenhängt." },
+        { "id": "s7", "text": "Auf PoWiLab erwarten dich Institutionen, Binnenmarkt und Streitfragen zur EU, kostenlos und ohne Anmeldung." }
+      ]
+    }
+  ]
+}
